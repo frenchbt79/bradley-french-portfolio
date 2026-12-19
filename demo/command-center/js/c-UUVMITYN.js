@@ -1,0 +1,1 @@
+var t=["#3B82F6","#2E9E5B","#D98A1C","#1FA2B8","#8B6FD6","#D2557A"],n=o=>{let r=0;for(let c of String(o||""))r=r*31+c.charCodeAt(0)|0;return t[Math.abs(r)%t.length]},a=o=>{let r=n(o);return{"--c":r,background:`color-mix(in srgb, ${r} 18%, var(--ios-card, var(--bg-secondary)))`,color:`color-mix(in srgb, ${r} var(--av-ink, 100%), var(--av-lift, #fff))`}};export{n as a,a as b};

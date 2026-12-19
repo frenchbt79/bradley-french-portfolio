@@ -1,0 +1,1 @@
+var r=t=>`${t.getFullYear()}-${String(t.getMonth()+1).padStart(2,"0")}-${String(t.getDate()).padStart(2,"0")}`;var o=t=>{if(!t)return null;let[e,n,a]=String(t).split("T")[0].split("-").map(Number);return new Date(e,n-1,a)};export{r as a,o as b};

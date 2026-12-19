@@ -1,0 +1,1 @@
+var r=/^(jr|sr|ii|iii|iv|aia|pe|ra|ncarb|leed|ap|phd|mba)\.?$/i;function n(i){let t=String(i||"").replace(/\([^)]*\)/g," ").split(/[\s,]+/).filter(e=>/^[A-Za-z0-9]/.test(e)&&!r.test(e));return t.length?((t[0][0]||"")+(t.length>1?t[t.length-1][0]:"")).toUpperCase():"?"}export{n as a};

@@ -1097,7 +1097,65 @@ html{font-kerning:normal;text-rendering:optimizeLegibility;font-feature-settings
 .sqn button{font:inherit;letter-spacing:inherit;text-transform:inherit;color:var(--ink);background:none;border:0;border-bottom:calc(var(--u)*2) solid var(--accent);padding:0 0 calc(var(--u)*2);margin-left:calc(var(--u)*14);cursor:pointer}
 @media (max-width:900px){.swh .sq{order:1;flex:1 1 100%;width:auto;gap:9px;padding:10px 0 8px;margin:0 0 6px}.sq svg{width:15px;height:15px}.sq input{font-size:16px;letter-spacing:.06em}.sq input::-webkit-search-cancel-button{width:13px;height:13px}.sqn{margin:-8px 0 16px;font-size:11.5px;letter-spacing:.14em}.sqn button{border-bottom-width:2px;padding-bottom:2px;margin-left:10px}}
 </style>
-</head>
+<style id="software-css">/* View software: second hero button + #software page. Uses the site's own tokens only. */
+.cta2{top:calc(var(--u)*753);background:transparent;color:var(--ink);box-shadow:inset 0 0 0 calc(var(--u)*1.6) var(--ink);text-decoration:none;box-sizing:border-box}
+.cta2:hover{background:var(--ink);color:var(--paper)}
+.sw2 .swl{font-size:calc(var(--u)*21);line-height:1.5;max-width:calc(var(--u)*760);margin:0;color:var(--ink)}
+.sw2 .swl b{font-weight:600}
+.swx{margin-top:calc(var(--u)*70)}
+.swx .rl{color:var(--accent)}
+.swe{font-family:var(--body);font-size:calc(var(--u)*12.5);font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);margin:0 0 calc(var(--u)*8)}
+.swt{font-family:"Antonio",var(--display);font-weight:700;text-transform:uppercase;font-size:calc(var(--u)*52);line-height:1;letter-spacing:.01em;margin:0 0 calc(var(--u)*10)}
+.swg{font-size:calc(var(--u)*22);line-height:1.4;margin:0 0 calc(var(--u)*30);max-width:calc(var(--u)*820)}
+.swb{display:grid;grid-template-columns:1.55fr 1fr;gap:calc(var(--u)*44);align-items:start}
+.swf{margin:0}.sim{position:relative}
+.swf img{display:block;width:100%;border-radius:calc(var(--u)*6);box-shadow:0 calc(var(--u)*18) calc(var(--u)*40) rgba(30,30,30,.18),0 calc(var(--u)*2) calc(var(--u)*6) rgba(30,30,30,.12)}
+.swf .pl{position:absolute;left:calc(var(--u)*20);bottom:calc(var(--u)*20);display:flex;align-items:center;gap:calc(var(--u)*12);background:var(--accent);color:#fff;font-size:calc(var(--u)*13);font-weight:700;letter-spacing:.2em;text-transform:uppercase;padding:calc(var(--u)*12) calc(var(--u)*18)}
+.swf .pl::before{content:"";border-left:calc(var(--u)*11) solid #fff;border-top:calc(var(--u)*7) solid transparent;border-bottom:calc(var(--u)*7) solid transparent}
+.swf figcaption{font-size:calc(var(--u)*12.5);color:var(--muted);margin-top:calc(var(--u)*14);letter-spacing:.02em}
+.swp{list-style:none;margin:0;padding:0;border-top:1px solid var(--ink)}
+.swp li{padding:calc(var(--u)*14) 0 calc(var(--u)*15);border-bottom:1px solid var(--rule);font-size:calc(var(--u)*16);line-height:1.45}
+.swp li b{display:block;font-family:"Antonio",var(--display);font-weight:700;text-transform:uppercase;font-size:calc(var(--u)*21);letter-spacing:.02em;line-height:1.1;margin-bottom:calc(var(--u)*4)}
+.swm{font-size:calc(var(--u)*12);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:calc(var(--u)*18) 0 0;line-height:1.7}
+.sws{display:flex;gap:calc(var(--u)*0);margin:calc(var(--u)*46) 0 calc(var(--u)*34);border-top:1px solid var(--ink);border-bottom:1px solid var(--rule)}
+.sws div{flex:1;padding:calc(var(--u)*18) calc(var(--u)*22) calc(var(--u)*16) 0}
+.sws div+div{padding-left:calc(var(--u)*22);border-left:1px solid var(--rule)}
+.sws b{display:block;font-family:"Antonio",var(--display);font-weight:700;font-size:calc(var(--u)*44);line-height:1;color:var(--accent);font-variant-numeric:tabular-nums}
+.sws span{display:block;margin-top:calc(var(--u)*8);font-size:calc(var(--u)*12.5);letter-spacing:.2em;text-transform:uppercase}
+.swr{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*28)}
+.swr a{display:block;color:var(--ink);text-decoration:none}
+.swr .im{aspect-ratio:4/3;overflow:hidden;border:1px solid var(--rule);background:#fff}
+.swr .im img{width:100%;height:100%;object-fit:cover;object-position:left top;transition:transform .6s}
+.swr a:hover .im img{transform:scale(1.04)}
+.swr small{display:flex;justify-content:space-between;margin:calc(var(--u)*14) 0 calc(var(--u)*6);font-size:calc(var(--u)*12.5);font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+.swr small i{font-style:normal;color:var(--accent)}
+.swr h4{font-family:"Antonio",var(--display);font-weight:700;text-transform:uppercase;font-size:calc(var(--u)*25);line-height:1.05;margin:0 0 calc(var(--u)*8)}
+.swr p{margin:0;font-size:calc(var(--u)*14.5);line-height:1.5;color:var(--muted)}
+.swr p b{color:var(--ink);font-weight:600}
+.swr .go{display:inline-block;margin-top:calc(var(--u)*12);font-size:calc(var(--u)*12.5);font-weight:700;letter-spacing:.2em;text-transform:uppercase;border-bottom:2px solid var(--accent);padding-bottom:3px}
+.swn{font-size:calc(var(--u)*12.5);color:var(--muted);margin:calc(var(--u)*26) 0 0;max-width:calc(var(--u)*900);line-height:1.6}
+@media (max-width:700px){
+  .cta2{margin-top:12px}
+  .sw2 .swl{font-size:18px}.swx{margin-top:48px}.swt{font-size:40px}.swg{font-size:19px}
+  .swb,.swr{grid-template-columns:1fr;gap:24px}.sws{flex-wrap:wrap}.sws div{flex:1 1 45%;padding:14px 0}.sws div+div{border-left:0;padding-left:0}
+  .sws b{font-size:36px}.swp li b{font-size:20px}.swp li{font-size:15px}.swr h4{font-size:24px}.swr p{font-size:15px}
+  .swf .pl{font-size:12px;left:12px;bottom:12px}
+}
+
+.phn{position:absolute;right:calc(var(--u)*-34);top:calc(var(--u)*70);width:calc(var(--u)*196);aspect-ratio:393/852;border:calc(var(--u)*7) solid #0d0d0d;border-radius:calc(var(--u)*30);overflow:hidden;background:#000;box-shadow:0 calc(var(--u)*22) calc(var(--u)*44) rgba(30,30,30,.35)}
+.phn iframe{width:393px;height:852px;border:0;transform-origin:0 0;display:block}
+.swd{margin-top:calc(var(--u)*24);display:flex;flex-direction:column;gap:calc(var(--u)*10)}
+.swd .swdb{position:static;width:auto;height:calc(var(--u)*48);display:inline-flex;align-self:flex-start;padding:0 calc(var(--u)*26);font-size:calc(var(--u)*14);text-decoration:none;box-sizing:border-box}
+.swd span{font-size:calc(var(--u)*12.5);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.swd span a{color:var(--ink);text-decoration:none;border-bottom:2px solid var(--accent);padding-bottom:1px}
+@media (max-width:700px){.phn{position:relative;right:auto;bottom:auto;width:70%;margin:24px auto 0;border-width:6px;border-radius:26px}.swd .swdb{height:50px;font-size:13px}}
+.swf figcaption{max-width:66%}@media (max-width:700px){.swf figcaption{max-width:none}}
+.swb>*,.swr>*{min-width:0}
+@media (max-width:700px){.phn{top:auto;width:62%;margin:20px auto 4px}.swd span{letter-spacing:.1em}}
+
+.swc{display:flex;flex-direction:column}.swr .pdf{display:inline-block;margin-top:calc(var(--u)*10);font-size:calc(var(--u)*12.5);font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);text-decoration:none}
+@media (max-width:700px){.swr .pdf{font-size:12px}}
+</style></head>
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#work" aria-label="Bradley French, home"><span class="bf" aria-hidden="true"><i>B</i>F</span><b>bradley french</b></a>
@@ -1333,7 +1391,8 @@ function work(){
   <div class="hxl"><h1><span class="o">${kern("Architecture,","LG")}</span><span>${kern("Interiors and","LG")}</span><span>${kern("Visualization","LG")}</span></h1>
   <p class="lede">Good buildings start with the people inside<br> them. Architecture is meant to be experienced,<br> and the true measure of a building is how it<br> makes people feel.</p>
   <div class="st"><div><b>${kern(String(P.length),"NM")}</b><span>Projects</span></div><div><b>${ns}</b><span>Sectors</span></div><div><b>${kern("2001","NM")}&thinsp;–&thinsp;${kern("2026","NM")}</b><span>Experience</span></div></div>
-  <button class="cta" data-go="">View projects ${AR}</button></div>
+  <button class="cta" data-go="">View projects ${AR}</button>
+  <a class="cta cta2" href="#software">View software ${AR}</a></div>
   <div class="hxr"><i class="arc"></i><i class="xh" style="left:calc(var(--u)*262);top:calc(var(--u)*138)"></i>
   <a class="hxi" href="#p-${hp.s}" aria-label="${esc(hp.t)}"><img src="img/${hp.s}/1.jpg" alt="${esc(hp.t)}, exterior rendering"></a><i class="hxg"></i><i class="hxo"></i><i class="hxb"></i>
   <div class="call"><b>${hp.no}</b>${S[hp.sec]}<br>${esc(hp.loc)}${hp.area?`<br>${esc(hp.area)}`:""}</div>
@@ -1524,9 +1583,37 @@ lb.onclick=e=>{if(e.target===lb)lb.classList.remove("on")};
 let tx=null;lb.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>40)step(d<0?1:-1)});
 document.addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
 let lastH="work",workY=0;
+const SWPDF={"a2h-baptist": ["reviews/Baptist-Memorial-Fayette-QA-QC-Review.pdf", "298 pages"], "a2h-oosm": ["reviews/Oxford-Orthopaedics-QA-QC-Review.pdf", "155 pages"], "a2h-vumc": ["reviews/VUMC-Modular-MRI-QA-QC-Review.pdf", "33 pages"]};
+const SWAPPS=[
+ {no:"S-01",k:"Firm operations",t:"Command Center",img:"cc",tag:"Time, time off, the handbook and the firm's records, in one app, on the desk and the phone.",
+  pts:[["Timesheets that fill themselves","Holidays and approved PTO are already in. Submit, approve or return with a note."],["Time off without the email chain","The request goes to the supervisor, HR is copied, and it lands on the calendar when approved."],["The handbook answers back","Ask in plain English. The answer comes from the firm's own manual."],["Fees by phase","Where each job stands against its fee before the invoice goes out, with G702/G703 billing."]],
+  meta:"Windows desktop and iPhone &nbsp;·&nbsp; Electron and Node",demo:"demo/command-center/index.html",demoAs:[["Principal","mlindqvist"],["Staff","hkowalski"]],cap:"Shown with Voss Hale Architecture, a fictional firm. Names, projects and figures are illustrative."},
+ {no:"S-02",k:"Project record",t:"Project Dashboard",img:"pd",tag:"See the whole project. Find the current set. Read from the project drive exactly as it is filed.",
+  pts:[["See the whole project","Drawings, sets, specs, RFIs, ASIs, change orders and submittals, laid out from the folder as it is."],["Find the current set","The latest sheet for every discipline, each ASI, RFI and addendum applied, as one PDF."],["Close out old projects","Signed sets and record drawings for any past job, without finding the person who ran it."],["Keep the team current","What changed, what is open and what is due, refreshed every 15 minutes."]],
+  meta:"Windows desktop and iPhone &nbsp;·&nbsp; Flutter &nbsp;·&nbsp; nothing moved or renamed",phone:"demo/command-center/pd/index.html",cap:"Shown with Voss Hale Architecture, a fictional firm. Names, projects and figures are illustrative."},
+ {no:"S-03",k:"Drawing review",t:"QA/QC drawing review",img:"rev-24402",tag:"A construction set read sheet by sheet, by discipline, with every comment pinned to the sheet that owns it.",
+  pts:[["Pinned where the problem is","A numbered pin on the view that shows the item, and one short comment list per sheet."],["Red only with a code basis","Red when a code section is confirmed from the edition the set names; blue to coordinate or confirm."],["A fix beside each comment","A suggested fix next to every comment, and corrected details drawn where a detail is wrong."],["Scored against the real job","Each review is compared with the job's own RFIs, ASIs and addenda, and the score is printed on the cover."]],
+  meta:"Envision 365 &nbsp;·&nbsp; Python &nbsp;·&nbsp; IBC base with local amendments",cap:"Sheet A6.10, Baptist Memorial Hospital-Fayette County: door schedule with review pins. Drawings produced while at A2H."}];
+const SWREV=[
+ {s:"a2h-baptist",img:"rev-24402",no:"H-01",yr:"Micro hospital",t:"Baptist Memorial Hospital-Fayette County",d:"<b>660 comments</b> on 169 sheets of a 298-page set. <b>84%</b> of the job's real changes caught."},
+ {s:"a2h-oosm",img:"rev-20186",no:"H-07",yr:"Medical office",t:"Oxford Orthopaedics & Sports Medicine",d:"<b>576 comments</b> on 91 sheets of a 155-page set. <b>92%</b> of the job's real changes caught."},
+ {s:"a2h-vumc",img:"rev-26265",no:"H-12",yr:"Imaging",t:"Vanderbilt University Medical Center Modular MRI",d:"<b>40 comments</b> on 18 sheets, structural through fire protection. Not yet scored."}];
+function software(){
+  const IM=n=>`img/software/${n}.jpg`;
+  app.innerHTML=`<section class="pg sw2"><div class="rail top">${sec("",`<a class="back" href="#work">← All work</a><h2>${kern("Software","LG")}</h2><p class="swl">Tools I design and build for the parts of practice I know best: <b>running the firm, finding the current set and checking drawings before they go out.</b> Each one started as a problem on a real project.</p>`)}</div>
+  <div class="rail">${SWAPPS.map(a=>`<div class="rs swx"><div class="rl">${a.no}</div><div class="rc"><p class="swe">${a.k}</p><h3 class="swt">${a.t}</h3><p class="swg">${a.tag}</p>
+   <div class="swb"><figure class="swf"><div class="sim"><img src="${IM(a.img)}" alt="${a.t} screen">${a.vid?`<span class="pl">${a.vid}</span>`:""}${a.phone?`<div class="phn"><iframe src="${a.phone}" title="Project Dashboard live demo" loading="lazy"></iframe></div>`:""}</div><figcaption>${a.cap}</figcaption></figure>
+   <div><ul class="swp">${a.pts.map(p=>`<li><b>${p[0]}</b>${p[1]}</li>`).join("")}</ul><p class="swm">${a.meta}</p>${a.demo?`<div class="swd"><a class="cta swdb" href="${a.demo}" target="_blank" rel="noopener">Try the live demo ${AR}</a><span>Open as ${a.demoAs.map(x=>`<a href="${a.demo}?u=${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join(" · ")}</span></div>`:""}${a.phone?`<div class="swd"><a class="cta swdb" href="${a.phone}" target="_blank" rel="noopener">Open the phone app ${AR}</a><span>Live in the phone frame: tap a project.</span></div>`:""}</div></div>
+   ${a.no==="S-03"?`<div class="sws"><div><b>3</b><span>Reviews shown</span></div><div><b>1,276</b><span>Comments</span></div><div><b>486</b><span>Pages</span></div><div><b>92%</b><span>Best score</span></div></div>
+   <div class="swr">${SWREV.map(r=>`<div class="swc"><a href="#p-${r.s}"><div class="im"><img src="${IM(r.img)}" alt="${r.t} review markup"></div><small><span><i>${(P.find(p=>p.s===r.s)||{}).no||""}</i> · ${r.yr}</span><span>Review</span></small><h4>${r.t}</h4><p>${r.d}</p><span class="go">View the project →</span></a><a class="pdf" href="${SWPDF[r.s][0]}" target="_blank" rel="noopener">Full review PDF · ${SWPDF[r.s][1]} ↓</a></div>`).join("")}</div>
+   <p class="swn">Scores compare each review with the job's own RFIs, ASIs and addenda, exact and partial matches counted. They are not blind tests: the software had read those records. The software proposes; a person reviews every comment before it goes on a sheet.</p>`:""}
+   </div></div>`).join("")}</div></section>`;
+  const fit=()=>app.querySelectorAll(".phn").forEach(f=>{const i=f.querySelector("iframe");if(i)i.style.transform="scale("+(f.clientWidth/393)+")"});fit();addEventListener("resize",fit);
+}
+
 function route(){
   const h=location.hash.slice(1)||"work";lb.classList.remove("on");
-  const pages={about,resume,contact,map},tab=pages[h]?h:"work";
+  const pages={about,resume,contact,map,software},tab=pages[h]?h:"work";
   const isWork=x=>!pages[x]&&!x.startsWith("p-");if(isWork(lastH))workY=scrollY;
   document.querySelectorAll("nav a").forEach(a=>a.id==="nav-"+tab?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
   if(pages[h])pages[h]();else if(h.startsWith("p-"))project(h.slice(2));else work();

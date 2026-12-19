@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <title>Voss Hale Studio</title>
+  <style>
+    :root { --bg:#FFFFFF; --text:#333333; --muted:#777777; --line:#DDDDDD; --accent:#2F7A8E; --track:#EFEFEF; --logo-bg:transparent; --logo-pad:0; }
+    :root[data-theme="dark"] { --bg:#0E0F12; --text:#E8ECF2; --muted:#7E8896; --line:#2A303B; --accent:#5CB0C6; --track:#1D212A; --logo-bg:#FFFFFF; --logo-pad:10px 14px; }
+    * { margin:0; padding:0; box-sizing:border-box; }
+    html, body { height:100%; }
+    body { background:var(--bg); color:var(--text); font-family:Arial,'Segoe UI',system-ui,sans-serif; display:flex; flex-direction:column; align-items:center; justify-content:center;
+           overflow:hidden; -webkit-app-region:drag; border:1px solid var(--line); position:relative; }
+    .bar-top { position:absolute; top:0; left:0; right:0; height:4px; background:var(--accent); }
+    .logo { background:var(--logo-bg); padding:var(--logo-pad); border-radius:10px; line-height:0; margin-bottom:22px; }
+    .logo img { width:236px; height:auto; display:block; }
+    h1 { font-family:'Alternate Gothic No.2 BT','Alternate Gothic No2 BT','Arial Narrow',Arial,sans-serif; font-weight:400; font-size:24px; letter-spacing:.16em; text-transform:uppercase; }
+    .rule { width:40px; height:2px; background:var(--accent); border-radius:1px; margin:10px 0 26px; }
+    .progress { width:200px; height:3px; border-radius:2px; background:var(--track); overflow:hidden; position:relative; }
+    .progress::after { content:""; position:absolute; top:0; bottom:0; width:40%; border-radius:2px; background:var(--accent); animation:slide 1.25s ease-in-out infinite; }
+    @keyframes slide { 0% { left:-40%; } 100% { left:100%; } }
+    @media (prefers-reduced-motion: reduce) { .progress::after { animation:none; left:0; width:100%; opacity:.5; } }
+    .status { font-size:12px; color:var(--muted); margin-top:12px; }
+    .version { position:absolute; bottom:14px; font-size:11px; color:var(--muted); font-variant-numeric:tabular-nums; }
+  </style>
+  <script>
+    // Same appearance preference as the main window (light | dark | system)
+    (function () {
+      var p = 'light'; try { p = localStorage.getItem('a2h_theme') || 'light'; } catch (e) {}
+      var dark = p === 'dark' || (p === 'system' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.setAttribute('data-theme', dark ? 'dark' : 'light');
+    })();
+  </script>
+</head>
+<body>
+  <div class="bar-top"></div>
+  <div class="logo"><img src="brand/a2h-logo.svg" alt="Voss Hale Architecture"></div>
+  <h1>Studio</h1>
+  <div class="rule"></div>
+  <div class="progress" role="progressbar" aria-label="Loading"></div>
+  <p class="status">Loading your workspace…</p>
+  <div class="version" id="v"></div>
+  <script>
+    var v = new URLSearchParams(location.search).get('v'); if (v) document.getElementById('v').textContent = 'v' + v;
+  </script>
+</body>
+</html>
