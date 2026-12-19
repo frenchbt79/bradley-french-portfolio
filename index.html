@@ -1153,6 +1153,10 @@ html{font-kerning:normal;text-rendering:optimizeLegibility;font-feature-settings
 .swb>*,.swr>*{min-width:0}
 @media (max-width:700px){.phn{top:auto;width:62%;margin:20px auto 4px}.swd span{letter-spacing:.1em}}
 
+.swr a.im{display:block;position:relative}
+.swr .imx{position:absolute;right:calc(var(--u)*10);bottom:calc(var(--u)*10);background:var(--accent);color:#fff;font-size:calc(var(--u)*11.5);font-weight:700;letter-spacing:.16em;text-transform:uppercase;padding:calc(var(--u)*7) calc(var(--u)*11)}
+@media (max-width:700px){.swr .imx{font-size:11px;padding:6px 10px;right:8px;bottom:8px}}
+
 .swc{display:flex;flex-direction:column}.swr .pdf{display:inline-block;margin-top:calc(var(--u)*10);font-size:calc(var(--u)*12.5);font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);text-decoration:none}
 @media (max-width:700px){.swr .pdf{font-size:12px}}
 </style></head>
@@ -1605,7 +1609,7 @@ function software(){
    <div class="swb"><figure class="swf"><div class="sim"><img src="${IM(a.img)}" alt="${a.t} screen">${a.vid?`<span class="pl">${a.vid}</span>`:""}${a.phone?`<div class="phn"><iframe src="${a.phone}" title="Project Dashboard live demo" loading="lazy"></iframe></div>`:""}</div><figcaption>${a.cap}</figcaption></figure>
    <div><ul class="swp">${a.pts.map(p=>`<li><b>${p[0]}</b>${p[1]}</li>`).join("")}</ul><p class="swm">${a.meta}</p>${a.demo?`<div class="swd"><a class="cta swdb" href="${a.demo}" target="_blank" rel="noopener">Try the live demo ${AR}</a><span>Open as ${a.demoAs.map(x=>`<a href="${a.demo}?u=${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join(" · ")}</span></div>`:""}${a.phone?`<div class="swd"><a class="cta swdb" href="${a.phone}" target="_blank" rel="noopener">Open the phone app ${AR}</a><span>Live in the phone frame: tap a project.</span></div>`:""}</div></div>
    ${a.no==="S-03"?`<div class="sws"><div><b>3</b><span>Reviews shown</span></div><div><b>1,276</b><span>Comments</span></div><div><b>486</b><span>Pages</span></div><div><b>92%</b><span>Best score</span></div></div>
-   <div class="swr">${SWREV.map(r=>`<div class="swc"><a href="#p-${r.s}"><div class="im"><img src="${IM(r.img)}" alt="${r.t} review markup"></div><small><span><i>${(P.find(p=>p.s===r.s)||{}).no||""}</i> · ${r.yr}</span><span>Review</span></small><h4>${r.t}</h4><p>${r.d}</p><span class="go">View the project →</span></a><a class="pdf" href="${SWPDF[r.s][0]}" target="_blank" rel="noopener">Full review PDF · ${SWPDF[r.s][1]} ↓</a></div>`).join("")}</div>
+   <div class="swr">${SWREV.map(r=>`<div class="swc"><a class="im" href="${(typeof SWPDF!=="undefined"&&SWPDF[r.s]?SWPDF[r.s][0]:"#p-"+r.s)}" target="_blank" rel="noopener" aria-label="Open the full ${r.t} review PDF"><img src="${IM(r.img)}" alt="${r.t} review markup"><span class="imx">Open full review PDF</span></a><a href="#p-${r.s}"><small><span><i>${(P.find(p=>p.s===r.s)||{}).no||""}</i> · ${r.yr}</span><span>Review</span></small><h4>${r.t}</h4><p>${r.d}</p><span class="go">View the project →</span></a><a class="pdf" href="${SWPDF[r.s][0]}" target="_blank" rel="noopener">Full review PDF · ${SWPDF[r.s][1]} ↓</a></div>`).join("")}</div>
    <p class="swn">Scores compare each review with the job's own RFIs, ASIs and addenda, exact and partial matches counted. They are not blind tests: the software had read those records. The software proposes; a person reviews every comment before it goes on a sheet.</p>`:""}
    </div></div>`).join("")}</div></section>`;
   const fit=()=>app.querySelectorAll(".phn").forEach(f=>{const i=f.querySelector("iframe");if(i)i.style.transform="scale("+(f.clientWidth/393)+")"});fit();addEventListener("resize",fit);
