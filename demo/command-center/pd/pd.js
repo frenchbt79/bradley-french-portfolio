@@ -154,7 +154,7 @@
   window.addEventListener('scroll', function () { var y = window.scrollY; $('top').classList.toggle('solid', y > 40); $('top').classList.toggle('show', !!current() && y > 120); }, { passive: true });
 
   // pic: the project's picture (a signed /api/pd/cover URL) shown full-bleed behind the title
-  function picSty(u) { return /^\/api\/pd\/cover\/[A-Za-z0-9._-]+\.jpg$/.test(u || '') ? ' data-sty="--pic:url(\'' + u + '\')"' : ''; }
+  function picSty(u) { return /^(\/api\/pd\/|rec\/)cover\/[A-Za-z0-9._-]+\.jpg$/.test(u || '') ? ' data-sty="--pic:url(\'' + u + '\')"' : ''; }
   function hero(inner, small, compact, big, pic) {
     var ps = picSty(pic);
     return '<section class="hero' + (small ? ' sm' : '') + (compact ? ' cmp' : '') + (big ? ' big' : '') + (ps ? ' pic' : '') + '"' + ps + '>' + (IN ? '' : '<div class="brandline"><img class="logo" src="../brand/a2h-logo-white.png" alt="Voss Hale"><span class="app">Project<br>Dashboard</span></div>') + inner + '</section>';

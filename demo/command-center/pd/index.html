@@ -24,6 +24,13 @@
   function fix(el){ ['src','href'].forEach(function(a){ var v = el.getAttribute && el.getAttribute(a); if (v && /^\/api\//.test(v)) { var f = file(v); el.setAttribute(a, f || 'data:,'); } }); }
   new MutationObserver(function(ms){ ms.forEach(function(m){ if (m.type === 'attributes') fix(m.target); m.addedNodes && m.addedNodes.forEach(function(n){ if (n.nodeType === 1) { fix(n); n.querySelectorAll && n.querySelectorAll('[src^="/api/"],[href^="/api/"]').forEach(fix); } }); }); })
     .observe(document.documentElement, { subtree: true, childList: true, attributes: true, attributeFilter: ['src','href'] });
+
+  (function(){ if (window.top !== window.self) return; var K='vh_demo_hint', TXT="Voss Hale Architecture is a fictional firm. Tap a project, then the tabs along the bottom. Nothing you change is saved."; try { if (sessionStorage.getItem(K)) return; sessionStorage.setItem(K,'1'); } catch(e){}
+    function show(){ var d=document.createElement('div'); d.setAttribute('role','status');
+      d.innerHTML='<b style="display:block;font-size:14px;margin-bottom:4px">Live demo</b>'+TXT+'<button type="button" aria-label="Close" style="position:absolute;right:8px;top:6px;background:none;border:0;color:#fff;font-size:20px;cursor:pointer">&times;</button>';
+      d.style.cssText='position:fixed;left:50%;top:16px;transform:translateX(-50%);width:min(440px,92vw);box-sizing:border-box;background:#1e1e1e;color:#fff;font:400 13px/1.45 Figtree,-apple-system,Arial,sans-serif;padding:14px 40px 14px 16px;border-left:4px solid #ee5d01;border-radius:6px;z-index:2147483647;box-shadow:0 10px 30px rgba(0,0,0,.45)';
+      d.querySelector('button').onclick=function(){ d.remove(); }; document.body.appendChild(d); setTimeout(function(){ if (d.parentNode) d.remove(); }, 9000); }
+    if (document.body) show(); else addEventListener('DOMContentLoaded', show); })();
   window.open = (function(o){ return function(u){ if (u && /\/api\//.test(String(u))) { toast('Opening documents is not part of this demo'); return null; } return o.apply(window, arguments); }; })(window.open);
 })();
 </script>
