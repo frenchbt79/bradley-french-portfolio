@@ -1,0 +1,1 @@
+document.addEventListener('click',function(e){if(innerWidth<900&&e.target.closest('#outlinesView a')){setTimeout(function(){var a=window.PDFViewerApplication;if(a&&a.viewsManager)a.viewsManager.close()},200)}},true);
