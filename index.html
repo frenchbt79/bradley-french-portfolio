@@ -1351,6 +1351,7 @@ html{font-kerning:normal;text-rendering:optimizeLegibility;font-feature-settings
 }
 @media (prefers-reduced-motion:reduce){.nw *{transition:none!important}}
 </style>
+<link rel="stylesheet" href="reviews.css">
 </head>
 
 <body>
@@ -1364,6 +1365,7 @@ html{font-kerning:normal;text-rendering:optimizeLegibility;font-feature-settings
 <div class="tps" role="group" aria-label="Preview a theme"><span>Theme preview</span><button class="chip" data-tp="">Drafted</button><button class="chip" data-tp="grid">Gridline</button><button class="chip" data-tp="sheet">Sheet</button><button class="chip" data-tp="poster">Poster</button></div></div></footer>
 <div class="lb" id="lb" role="dialog" aria-label="Image viewer"><button class="x" aria-label="Close">✕</button><button class="l" aria-label="Previous image">‹</button><img alt=""><button class="r" aria-label="Next image">›</button></div>
 <script src="copy.js"></script>
+<script src="reviews.js"></script>
 <script>
 const S={H:"Healthcare",E:"Education",N:"Multifamily Housing",P:"Private Residences",C:"Civic + Parks",W:"Workplace + Repositioning",L:"Hospitality",R:"Religious + Cemetery",I:"Industrial + Retail",A:"Aerial Photography"};
 const F={A:"A2H",W:"Wright Heerema Architects",T:"STR Partners",K:"Kenneth E. Giere, Architect",S:"Soraya Planning & Design",C:"Mary Cook Associates",G:"GREC Architects",M:"Mekus Tanager",D:"M2 Design",L:"Lowenstein Durante Architects",B:"Independent"};
@@ -1788,10 +1790,6 @@ lb.onclick=e=>{if(e.target===lb)lb.classList.remove("on")};
 let tx=null;lb.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>40)step(d<0?1:-1)});
 document.addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
 let lastH="work",workY=0;
-const SWREV=[
- {"img":"review-micro-hospital","yr":"Micro hospital","t":"Community Micro Hospital","d":"<b>725 comments</b> on 140 of 155 sheets. Shown: roof plan with corrected cricket lines drawn on the plan."},
- {"img":"review-medical-office","yr":"Medical office","t":"Medical Office Building","d":"<b>517 comments</b> on 104 of 115 sheets. Shown: exterior wall details with the comment list."},
- {"img":"review-municipal","yr":"Municipal","t":"Municipal Complex","d":"<b>164 comments</b> on 66 of 79 sheets. Shown: HVAC schedules with cells marked."}];
 const SWLONG={
 "drawing-review":`<p>A door sits on one sheet. The rating of the wall around it sits on another, and the hardware is in the spec book. Envision 365 reads the whole set before it goes out, then checks each piece against the others.</p>
 <p>Code goes first. It pulls the text, tags and schedules off each sheet, runs the numbers and compares one sheet with the next. What code cannot settle goes to AI readers, one for each trade: life safety, architecture, civil, structure, mechanical, plumbing, electrical and the rest.</p>
@@ -1990,13 +1988,13 @@ function envision(){
   <p class="cap2">Sheet A2.01, Community Micro Hospital. Select a number on the drawing or a title in the list. Project, firm and place names removed.</p>
   <div class="tx">${SWLONG["drawing-review"]}</div>
   <h4 id="e-how">How a review runs</h4><ol class="st5">${[["Read","Every sheet is indexed. Text, tags and schedules come off the drawings."],["Check","Code compares sheet against sheet and runs the calculations."],["Question","A reader for each trade looks at what code could not settle."],["Confirm","Each comment goes back to the drawing. Wrong and repeated ones come out."],["Mark","Comments land on the item: must fix, coordination, question or minor."]].map((x,i)=>`<li><i>${i+1}</i><b>${x[0]}</b>${x[1]}</li>`).join("")}</ol>
-  <h4 id="e-set">Sample sets</h4><div class="ss">${SWREV.map(r=>`<a href="${nwIm(r.img)}" target="_blank" rel="noopener" aria-label="Open the ${r.t} sheet image"><img src="${nwIm(r.img)}" alt="${r.t} review markup" loading="lazy"><b>${r.t}</b><span>${r.d}</span></a>`).join("")}</div>
+  ${rvHtml()}
   <h4 id="e-chk">What it checks</h4><p class="chl">Each agent or check has a single job, and its status is where it stands today. Every real set the software reads adds to the list.</p>
   <div class="lg" role="group" aria-label="Status">${SWQ.map(([x])=>`<button type="button" data-st="${x}"><b>${n(x)}</b>${x}</button>`).join("")}</div><div class="agw"></div>
   <p class="cap2 lgl">Sets are shown with names changed and logos, seals and location maps removed. Drawings were prepared by others, and all rights remain with their owners. Comments come from software and AI readers and are for the design team to confirm; they are not a licensed professional's review.</p>
   ${nwNext("envision-365")}`,"dr");
   const show=x=>{app.querySelector(".agw").innerHTML=swList(x);app.querySelectorAll(".lg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.st===x))};
-  app.querySelectorAll("[data-st]").forEach(b=>b.addEventListener("click",()=>show(b.dataset.st)));show("Working now");
+  app.querySelectorAll("[data-st]").forEach(b=>b.addEventListener("click",()=>show(b.dataset.st)));show("Working now");rvInit(app.querySelector(".nw"));
 }
 const nwItems=h=>`<h4>What is in it</h4><div class="it">${SWMORE[h].map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join("")}</div>`;
 const nwRow=(im,t,p,r)=>`<div class="fr ${r?"rv":""}"><img src="${nwIm(im)}" alt="${t} screen" loading="lazy"><div><h5>${t}</h5><p>${p}</p></div></div>`;
