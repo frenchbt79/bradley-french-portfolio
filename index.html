@@ -1262,7 +1262,97 @@ html{font-kerning:normal;text-rendering:optimizeLegibility;font-feature-settings
  .pg:has(.sum) .jb .rl{font-size:15px;letter-spacing:.05em}
 }
 </style>
+<style id="software2-css">
+/* Software pages, Dec 26 2026: landing page plus one page for each program. Tokens and fonts are the site's own. */
+.nw h2{font-size:calc(var(--u)*132)!important;line-height:.9!important;margin:0}.nw .o{color:var(--accent)}.nw :is(div,a,span,li,b){white-space:normal}.nw h2,.nw h2 *,.nw h3{white-space:nowrap}
+.nw .lede{position:static;font-size:calc(var(--u)*22);line-height:1.45;max-width:calc(var(--u)*400);margin:calc(var(--u)*26) 0 0;color:var(--ink)}
+.nw button{font-family:inherit;color:inherit;cursor:pointer}.nw :is(a,button,summary):focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.nh{position:relative;height:calc(var(--u)*570)}.nhl{position:relative;z-index:2;padding-top:calc(var(--u)*24);max-width:calc(var(--u)*520)}
+.nhr{position:absolute;left:calc(var(--u)*330);right:calc(var(--u)*-60);top:calc(var(--u)*-66);bottom:0}
+.nhr .arc{left:calc(var(--u)*110);right:auto;top:calc(var(--u)*70);z-index:0}
+.cut{position:absolute;inset:0;clip-path:polygon(36% 0,100% 0,100% 80%,12.5% 80%);overflow:hidden;background:#fff}.cut img{position:absolute;height:104%;width:auto;max-width:none;left:-27%;top:-11%}
+.wd{position:absolute;inset:0 0 -8% 0;clip-path:polygon(100% 14%,100% 88%,70% 100%);background:linear-gradient(200deg,rgba(238,93,1,.5),rgba(238,93,1,.92));mix-blend-mode:multiply}
+.hs{position:absolute;width:calc(var(--u)*430);right:calc(var(--u)*170);bottom:calc(var(--u)*6);border-radius:calc(var(--u)*7);box-shadow:0 calc(var(--u)*22) calc(var(--u)*46) rgba(30,30,30,.32)}
+.nw .ph,.hp{display:block;box-sizing:border-box;border:calc(var(--u)*6) solid #1b1b1b;border-radius:calc(var(--u)*28);overflow:hidden;box-shadow:0 calc(var(--u)*22) calc(var(--u)*44) rgba(30,30,30,.28);background:#fff}.nw .ph img,.hp img{display:block;width:100%;aspect-ratio:786/1704}
+.hp{position:absolute;width:calc(var(--u)*166);right:calc(var(--u)*70);bottom:calc(var(--u)*-22)}
+.nx{display:grid;grid-template-columns:repeat(3,1fr);gap:calc(var(--u)*34);margin-top:calc(var(--u)*56)}.nx.two{grid-template-columns:1fr 1fr;margin:calc(var(--u)*90) 0 calc(var(--u)*30)}
+.nx a{position:relative;border-top:calc(var(--u)*3) solid var(--accent);padding:calc(var(--u)*14) calc(var(--u)*40) calc(var(--u)*6) 0;text-decoration:none;color:var(--ink)}.nx a::after{content:"→";position:absolute;right:0;top:calc(var(--u)*14);font-size:calc(var(--u)*24);color:var(--accent);transition:transform .2s}.nx a:hover::after{transform:translateX(4px)}.nx a:hover span{color:var(--accent)}
+.nx span{display:block;font-family:"Antonio",var(--display);font-weight:700;text-transform:uppercase;font-size:calc(var(--u)*29);line-height:1.2}.nx b{font-weight:500;font-size:calc(var(--u)*16.5);color:var(--muted)}
+.nw h3{font-family:"League Gothic",var(--display);font-weight:400;text-transform:uppercase;font-size:calc(var(--u)*88);line-height:.92;margin:0 0 calc(var(--u)*16)}.nw h3 a{color:inherit;text-decoration:none}.nw h3 a:hover{color:var(--accent)}
+.nw .swe{color:var(--accent)}.nw .ft>p:not(.swe){font-size:calc(var(--u)*20);line-height:1.5;margin:0;max-width:calc(var(--u)*520)}
+.nw .ft ul{list-style:none;margin:calc(var(--u)*22) 0 calc(var(--u)*28);padding:0;max-width:none}.nw .ft li{border-top:1px solid #D9CBBF;padding:calc(var(--u)*11) 0;font-size:calc(var(--u)*17);line-height:1.4;margin:0}.nw li::before,.nw li::after{content:none!important}
+.f1{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-top:calc(var(--u)*110)}.fs{display:flex;gap:calc(var(--u)*38)}.fs div{font-size:calc(var(--u)*15);color:var(--muted)}.fs b{display:block;font-family:"Antonio",var(--display);font-size:calc(var(--u)*46);line-height:1.15;color:var(--ink)}
+.fd{position:relative;margin:calc(var(--u)*34) calc(var(--u)*-60) 0 0}.sheet{position:relative}.sheet>img{width:100%;display:block;mix-blend-mode:multiply}
+.nw .pin{position:absolute;transform:translate(-50%,-50%);width:calc(var(--u)*50);height:calc(var(--u)*50);padding:0;border-radius:50%;display:grid;place-items:center;background:#fff;color:var(--accent);border:calc(var(--u)*2.5) solid var(--accent);font:700 calc(var(--u)*17)/1 var(--body);box-sizing:border-box;transition:box-shadow .2s}
+.nw .pin:hover{box-shadow:0 0 0 calc(var(--u)*6) rgba(238,93,1,.18)}.nw .pin.on{background:var(--accent);color:#fff;box-shadow:0 0 0 calc(var(--u)*9) rgba(238,93,1,.22);z-index:2}
+.wk .pin{width:calc(var(--u)*38);height:calc(var(--u)*38);font-size:calc(var(--u)*14)}
+.cc{position:absolute;left:0;top:44%;width:calc(var(--u)*330);min-height:calc(var(--u)*236);box-sizing:border-box;background:#fffdfa;padding:calc(var(--u)*22) calc(var(--u)*24);border-top:calc(var(--u)*3) solid var(--accent);box-shadow:0 calc(var(--u)*18) calc(var(--u)*40) rgba(30,30,30,.16);z-index:3}
+.cc em{font-style:normal;margin-right:.5em}.nw .cc .ci{font-size:calc(var(--u)*18.5);line-height:1.4;margin:0 0 calc(var(--u)*14)}.nw .cf{font-size:calc(var(--u)*15.5);line-height:1.45;margin:0;color:#333230}.cf b{display:block;font-size:calc(var(--u)*11.5);letter-spacing:.2em;text-transform:uppercase;margin-bottom:calc(var(--u)*3)}
+.bt{display:flex;align-items:center;gap:calc(var(--u)*28);margin-top:calc(var(--u)*30)}.bt span{font-size:calc(var(--u)*15.5);color:var(--muted)}
+.nw .cta.s{position:static;display:inline-flex;align-items:center;width:auto;height:calc(var(--u)*54);padding:0 calc(var(--u)*26);font-size:calc(var(--u)*14.5);text-decoration:none;box-sizing:border-box;color:#fff}
+.f2{display:grid;grid-template-columns:1.62fr 1fr;gap:calc(var(--u)*64);align-items:center;margin-top:calc(var(--u)*130)}
+.scx{display:block;position:relative;margin-left:calc(var(--u)*-60);padding-bottom:calc(var(--u)*110)}.scx img{display:block;border-radius:calc(var(--u)*8);box-shadow:0 calc(var(--u)*24) calc(var(--u)*54) rgba(30,30,30,.26)}.scx .a{width:92%}.scx .b{position:absolute;width:54%;right:0;bottom:0}
+.f3{display:grid;grid-template-columns:1fr 1.5fr;gap:calc(var(--u)*40);align-items:center;margin:calc(var(--u)*120) 0 calc(var(--u)*70)}
+.phs{position:relative;display:flex;justify-content:flex-end;gap:calc(var(--u)*22);align-items:flex-start}.phs .arc,.pdc .arc{width:calc(var(--u)*560);height:calc(var(--u)*560);left:calc(var(--u)*70);right:auto;top:calc(var(--u)*-20);z-index:0}
+.phs .ph{width:calc(var(--u)*206);position:relative;z-index:1}.phs .ph:nth-of-type(2){margin-top:calc(var(--u)*58)}.phs .ph:nth-of-type(3){margin-top:calc(var(--u)*18)}
+.nw .cap2{font-size:calc(var(--u)*13.5);line-height:1.5;color:var(--muted);margin:calc(var(--u)*12) 0 0;max-width:calc(var(--u)*820)}.nw .lgl{margin-top:calc(var(--u)*40)}
+.nw .swv{aspect-ratio:16/9;background:#1b1b1b}
+/* program pages */
+.dh1{display:flex;align-items:flex-end;justify-content:space-between;gap:calc(var(--u)*40);margin-top:calc(var(--u)*14)}.nw .dh1 h2{font-size:calc(var(--u)*150)!important;white-space:nowrap}.dh1 .lede{margin:0 0 calc(var(--u)*14);max-width:calc(var(--u)*440)}
+.tabs{display:flex;gap:calc(var(--u)*36);border-bottom:1px solid #D9CBBF;margin:calc(var(--u)*34) 0 calc(var(--u)*30)}.tabs button{background:none;border:0;padding:0 0 calc(var(--u)*12);font-family:"Antonio",var(--display);font-weight:700;text-transform:uppercase;font-size:calc(var(--u)*20)}.tabs button:hover{color:var(--accent);box-shadow:0 calc(var(--u)*3) 0 var(--accent)}
+.wk{display:grid;grid-template-columns:1fr calc(var(--u)*330);gap:calc(var(--u)*34);align-items:start}.wk ol{list-style:none;margin:0;padding:0;max-width:none}.wk li{border-top:1px solid #D9CBBF;margin:0;padding:0;max-width:none}.wk li.on{border-top:calc(var(--u)*3) solid var(--accent)}
+.wk li button{display:flex;gap:calc(var(--u)*14);align-items:baseline;width:100%;text-align:left;background:none;border:0;padding:calc(var(--u)*11) 0;font-family:"Antonio",var(--display);font-weight:700;text-transform:uppercase;font-size:calc(var(--u)*21);line-height:1.2}.wk li button:hover{color:var(--accent)}.wk em{font:700 calc(var(--u)*15)/1 var(--body);color:var(--accent)}
+.wd2{display:none;padding:0 0 calc(var(--u)*14) calc(var(--u)*33)}.wk li.on .wd2{display:block}.nw .wd2 p{font-size:calc(var(--u)*16);line-height:1.45;margin:0 0 calc(var(--u)*10)}
+.tx{columns:2;column-gap:calc(var(--u)*48);margin-top:calc(var(--u)*56);border-top:1px solid var(--ink);padding-top:calc(var(--u)*24)}.nw .tx p{break-inside:avoid;font-size:calc(var(--u)*18);line-height:1.55;margin:0 0 calc(var(--u)*16);max-width:none;color:var(--ink);text-wrap:pretty}
+.nw h4{font-family:"Antonio",var(--display);font-weight:700;text-transform:uppercase;font-size:calc(var(--u)*40);line-height:1.1;letter-spacing:0;color:var(--ink);margin:calc(var(--u)*80) 0 calc(var(--u)*24)}.nw h5{font-family:"Antonio",var(--display);font-weight:700;text-transform:uppercase;font-size:calc(var(--u)*30);line-height:1.12;margin:0 0 calc(var(--u)*10)}
+.st5{list-style:none;margin:0;padding:0;max-width:none!important;display:grid;grid-template-columns:repeat(5,1fr);position:relative}.st5::before{content:"";position:absolute;left:0;right:18%;top:calc(var(--u)*17);height:1px;background:var(--ink)}.nw .st5 li{font-size:calc(var(--u)*15.5);line-height:1.45;padding:0 calc(var(--u)*22) 0 0;margin:0}.st5 i{position:relative;display:block;font:700 calc(var(--u)*16)/calc(var(--u)*34) var(--body);width:calc(var(--u)*34);height:calc(var(--u)*34);text-align:center;border-radius:50%;background:var(--accent);color:#fff;margin-bottom:calc(var(--u)*14)}.st5 b{display:block;font-family:"Antonio",var(--display);text-transform:uppercase;font-size:calc(var(--u)*24);line-height:1.3}
+.ss{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:calc(var(--u)*26);align-items:end}.ss a{color:var(--ink);text-decoration:none;font-size:calc(var(--u)*15.5);line-height:1.45}.ss img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:left top;margin-bottom:calc(var(--u)*14);box-shadow:0 calc(var(--u)*8) calc(var(--u)*24) rgba(30,30,30,.12)}.ss a>b{display:block;font-family:"Antonio",var(--display);text-transform:uppercase;font-size:calc(var(--u)*23);line-height:1.3}.ss a:hover>b{color:var(--accent)}.ss span{display:block;min-height:calc(var(--u)*68)}
+.nw .chl{font-size:calc(var(--u)*18);line-height:1.5;margin:0 0 calc(var(--u)*24);max-width:calc(var(--u)*760)}
+.lg{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid #D9CBBF}.lg button{background:none;border:0;text-align:left;padding:0 0 calc(var(--u)*14);font-size:calc(var(--u)*16.5);font-weight:500}.lg b{display:block;font-family:"Antonio",var(--display);font-size:calc(var(--u)*52);line-height:1.15;color:var(--ink)}.lg button:hover b,.lg [aria-pressed=true] b{color:var(--accent)}.lg [aria-pressed=true]{box-shadow:0 calc(var(--u)*3) 0 var(--accent);font-weight:700}
+.ag{display:grid;grid-template-columns:calc(var(--u)*300) 1fr;gap:calc(var(--u)*40);padding:calc(var(--u)*28) 0;border-bottom:1px solid #D9CBBF}.nw .agh h5{font-size:calc(var(--u)*26)}.nw .agh p{font-size:calc(var(--u)*15.5);line-height:1.45;color:var(--muted);margin:0}
+.agl{columns:2;column-gap:calc(var(--u)*34)}.agl details{break-inside:avoid;border-bottom:1px solid #D9CBBF}.agl summary{list-style:none;cursor:pointer;position:relative;padding:calc(var(--u)*11) calc(var(--u)*30) calc(var(--u)*11) 0;font-size:calc(var(--u)*17);font-weight:600;line-height:1.35}.agl summary::-webkit-details-marker{display:none}.agl summary::after{content:"+";position:absolute;right:calc(var(--u)*4);top:calc(var(--u)*6);font-size:calc(var(--u)*24);line-height:1.2;font-weight:400;color:var(--accent)}.agl [open] summary::after{content:"–"}.agl summary:hover{color:var(--accent)}.nw .agl p{font-size:calc(var(--u)*15.5);line-height:1.5;margin:0 0 calc(var(--u)*14);padding-right:calc(var(--u)*20);max-width:none}
+.lbar{display:flex;align-items:center;gap:calc(var(--u)*30);margin:calc(var(--u)*34) 0 calc(var(--u)*14);font-size:calc(var(--u)*16)}.ld{font-weight:700;color:var(--accent)}.lbar>a{margin-left:auto;color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent)}.rol button{background:none;border:0;padding:0 0 2px;margin-left:calc(var(--u)*14);font-size:inherit;font-weight:600}.rol [aria-pressed=true]{border-bottom:2px solid var(--accent)}
+.live{position:relative;aspect-ratio:1440/860;overflow:hidden;border-radius:calc(var(--u)*10);background:#1b1b1b;box-shadow:0 calc(var(--u)*26) calc(var(--u)*60) rgba(30,30,30,.26)}.live iframe{width:1440px;height:860px;border:0;transform-origin:0 0;display:block}
+.nw .ph.lv{aspect-ratio:393/852;box-sizing:content-box}.ph.lv iframe{width:393px;height:852px;border:0;transform-origin:0 0;display:block}
+.fr{display:grid;grid-template-columns:1.9fr 1fr;gap:calc(var(--u)*56);align-items:center;margin-top:calc(var(--u)*80)}.fr.rv{grid-template-columns:1fr 1.9fr}.fr.rv img{order:2}.fr img{display:block;width:100%;height:auto;border-radius:calc(var(--u)*8);box-shadow:0 calc(var(--u)*20) calc(var(--u)*46) rgba(30,30,30,.22)}.nw .fr h5{font-size:calc(var(--u)*38)}.nw .fr p{font-size:calc(var(--u)*18.5);line-height:1.5;margin:0}
+.it{display:grid;grid-template-columns:repeat(3,1fr);column-gap:calc(var(--u)*34)}.it div{border-top:1px solid #D9CBBF;padding:calc(var(--u)*14) calc(var(--u)*16) calc(var(--u)*22) 0;font-size:calc(var(--u)*16);line-height:1.45}.it b{display:block;font-family:"Antonio",var(--display);text-transform:uppercase;font-size:calc(var(--u)*23);line-height:1.3}
+.nw .sim{position:relative}.nw .sim>img,.nw .swv{display:block;width:100%;aspect-ratio:1400/838;border-radius:calc(var(--u)*8);box-shadow:0 calc(var(--u)*20) calc(var(--u)*46) rgba(30,30,30,.22)}.nw .pl{position:absolute;left:calc(var(--u)*24);bottom:calc(var(--u)*24);display:flex;align-items:center;gap:calc(var(--u)*12);border:0;background:var(--accent);color:#fff;font-size:calc(var(--u)*16);font-weight:700;padding:calc(var(--u)*14) calc(var(--u)*22)}.nw .pl::before{content:"";border-left:calc(var(--u)*11) solid #fff;border-top:calc(var(--u)*7) solid transparent;border-bottom:calc(var(--u)*7) solid transparent}.nw .pl:hover{background:var(--ink)}
+.pdh{display:grid;grid-template-columns:1fr calc(var(--u)*330) calc(var(--u)*400);gap:calc(var(--u)*56);align-items:center;margin-top:calc(var(--u)*46)}.pdc{position:relative}.pdc .arc{left:calc(var(--u)*60);top:calc(var(--u)*70)}.pdc .ph{position:relative;z-index:1}.pdr{display:flex;gap:calc(var(--u)*20);align-items:flex-start}.pdr .ph{flex:1}.pdr .ph+.ph{margin-top:calc(var(--u)*60)}
+.pdl ol{list-style:none;margin:calc(var(--u)*14) 0 calc(var(--u)*28);padding:0;max-width:none}.nw .pdl li{border-top:1px solid #D9CBBF;padding:calc(var(--u)*13) 0;margin:0;font-size:calc(var(--u)*16);line-height:1.45}.pdl li b{display:block;font-size:calc(var(--u)*18)}
+@media (min-width:701px) and (max-width:1100px){
+ .cc{position:static;width:auto;min-height:150px;margin:16px calc(var(--u)*60) 0 0;box-shadow:none}.nw .cc .ci{font-size:17px}.nw .cf{font-size:15px}.nw :is(.lede,.ft>p:not(.swe),.tx p,.fr p,.chl){font-size:max(16px,calc(var(--u)*19))}.nw :is(.ft li,.nx b,.st5 li,.ss a,.it div,.agh p,.agl p,.pdl li,.wd2 p,.lbar,.fs div,.lg button,.bt span){font-size:14.5px}.nw .cap2{font-size:13px}.nw .pin,.wk .pin{width:32px;height:32px;font-size:12px}.wk{grid-template-columns:1fr}.st5{grid-template-columns:repeat(5,1fr)}.agl summary{font-size:15.5px}.it{grid-template-columns:1fr 1fr}.pdh{grid-template-columns:1fr 1fr}.pdr{display:none}.nw .pl{font-size:14px}
+ .nw h2{font-size:10.4vw!important}.nw .dh1 h2{font-size:12vw!important}.dh1{display:block}.nw .dh1 .lede{max-width:34em;margin:14px 0 0}
+ .nh{height:58vw}.nhl{max-width:46vw}.nhl .lede{max-width:27vw}.nhr{left:32%;right:-30px}.cut img{left:-60%}.hs{width:36vw;right:13vw}.hp{width:14vw;right:5vw}
+ .phs{gap:12px}.phs .ph{width:30%}.nw .cta.s{white-space:nowrap;padding:0 18px;font-size:12.5px}.nw h3{font-size:9vw}.f2{gap:36px}
+}
+@media (max-width:700px){
+ .nw h2{font-size:68px!important}.nw .dh1 h2{font-size:min(68px,15.4vw)!important}.nw .lede{font-size:18px;max-width:none;margin:16px 0 0}
+ .nh{height:auto}.nhl{padding:0;max-width:none}.nhr{position:relative;left:auto;right:auto;top:auto;height:290px;margin:22px -20px 0}.cut{clip-path:polygon(22% 0,100% 0,100% 80%,0 80%)}.cut img{height:100%;left:-34%;top:-8%}.hs{width:62%;right:21%;bottom:8px;border-radius:5px}.hp{width:98px;right:22px;bottom:-8px;border-width:4px;border-radius:17px}.nhr .arc{display:none}
+ .nx,.nx.two{grid-template-columns:1fr;gap:0;margin-top:34px}.nx a,.nx.two a{border-top:1px solid #D9CBBF;padding:14px 40px 14px 0}.nx a:first-child{border-top:3px solid var(--accent)}.nx span{font-size:25px}.nx b{font-size:15px}.nx a::after{font-size:22px;top:18px}
+ .nw h3{font-size:56px;margin-bottom:12px}.nw .ft>p:not(.swe){font-size:17px}.nw .ft li{font-size:16px;padding:10px 0!important}.nw .pin[data-p="4"]{transform:translate(-15%,-98%)}.nw .ft ul{margin:18px 0 22px}.nw .swe{font-size:12px}
+ .f1{display:block;margin-top:64px}.fs{margin-top:22px;gap:26px}.fs b{font-size:34px}.fs div{font-size:14px}
+ .fd{margin:24px -20px 0}.fd .sheet,.wk .sheet{overflow-x:auto}.fd .sheet>img,.wk .sheet>img{width:100%}.nw .pin,.wk .pin{width:30px;height:30px;font-size:12px;border-width:2px}.nw .pin::after{content:"";position:absolute;inset:-8px}.nw .pin.on{box-shadow:0 0 0 5px rgba(238,93,1,.22)}
+ .cc{position:static;width:auto;min-height:196px;margin:14px 20px 0;padding:16px 18px;border-top-width:3px;box-shadow:none}.nw .cc .ci{font-size:17px}.nw .cf{font-size:15px}.cf b{font-size:11px}
+ .bt{display:block;margin-top:20px}.bt span{display:block;font-size:14px;margin-top:12px}.nw .cta.s{height:52px;padding:0 22px;font-size:13px}
+ .f2,.f3{display:flex;flex-direction:column;align-items:stretch;gap:26px;margin-top:70px}.f2 .ft{order:-1}.scx{margin:0 -20px 0 0;padding-bottom:46px}.scx img{border-radius:6px}.phs{gap:10px;justify-content:center}.phs .ph{width:31%}.nw .ph{border-width:4px;border-radius:18px}.phs .arc{width:300px;height:300px;left:26px;top:-30px}.phs .ph:nth-of-type(2){margin-top:24px}.phs .ph:nth-of-type(3){margin-top:8px}
+ .nw .cap2{font-size:13px;margin-top:12px}.nw .lgl{margin-top:28px}
+ .dh1{display:block;margin-top:10px}.tabs{gap:22px;overflow-x:auto;margin:24px -20px 20px 0;scrollbar-width:none}.tabs button{font-size:18px;white-space:nowrap;padding-bottom:10px}
+ .wk{display:block}.wk .sheet{margin:0 -20px 16px}.wk li button{font-size:20px;padding:11px 0;gap:12px}.wk em{font-size:14px}.wd2{padding:0 0 14px 30px}.nw .wd2 p{font-size:16px}
+ .tx{columns:1;margin-top:36px;padding-top:18px}.nw .tx p{font-size:17px;margin-bottom:14px}.nw h4{font-size:32px;margin:52px 0 18px}.nw h5,.nw .fr h5{font-size:27px}
+ .st5{grid-template-columns:1fr}.st5::before{left:16px;right:auto;top:10px;bottom:60px;width:1px;height:auto}.nw .st5 li{font-size:16px;padding:0 0 20px 52px;position:relative}.st5 i{position:absolute;left:0;top:0;width:33px;height:33px;font-size:15px;line-height:33px}.st5 b{font-size:22px}
+ .ss{grid-template-columns:1fr;gap:30px}.ss a{font-size:15.5px}.ss a>b{font-size:23px}.ss img{margin-bottom:12px}.ss span{min-height:0}
+ .nw .chl{font-size:16.5px;margin-bottom:18px}.lg{grid-template-columns:1fr 1fr;row-gap:12px}.lg button{font-size:15.5px;padding-bottom:10px}.lg b{font-size:38px}
+ .ag{display:block;padding:24px 0}.nw .agh h5{font-size:24px}.nw .agh p{font-size:15px;margin-bottom:12px}.agl{columns:1}.agl summary{font-size:16.5px;padding:12px 30px 12px 0}.agl summary::after{font-size:24px;top:7px}.nw .agl p{font-size:15.5px}
+ .lbar{margin:24px 0 14px;font-size:16px}.nw .ph.lv{width:78%;max-width:320px;margin:0 auto;border-width:6px;border-radius:30px}
+ .fr,.fr.rv{display:flex;flex-direction:column;align-items:stretch;gap:18px;margin-top:48px}.fr.rv img{order:0}.nw .fr p{font-size:17px}
+ .it{grid-template-columns:1fr}.it div{font-size:16px;padding:12px 0 14px}.it b{font-size:22px}
+ .nw .pl{left:12px;bottom:12px;font-size:14px;padding:11px 15px;gap:10px}.nw .pl::before{border-left-width:10px;border-top-width:6px;border-bottom-width:6px}
+ .pdh{display:flex;flex-direction:column;align-items:stretch;gap:30px;margin-top:26px}.pdc{order:-1}.pdr{display:none}.pdc .arc{width:330px;height:330px;left:50%;margin-left:-165px;top:90px}.nw .pdl li{font-size:16px;padding:12px 0}.pdl li b{font-size:17px}.nw .nx.two{margin:56px 0 20px}
+}
+@media (prefers-reduced-motion:reduce){.nw *{transition:none!important}}
+</style>
 </head>
+
 <body>
 <header class="top"><div class="wrap">
   <a class="brand" href="#work" aria-label="Bradley French, home"><span class="bf" aria-hidden="true"><i>B</i>F</span><b>bradley french</b></a>
@@ -1569,7 +1659,7 @@ function project(slug){
   <h2>${kern(p.t,"LG")}</h2>
   <div class="tb"><div><small>Sheet</small>${p.no} / ${SC[p.sec]}</div><div><small>Sector</small>${S[p.sec]}</div><div><small>Firm</small>${esc(F[p.firm]||"Other")}</div><div><small>Year</small>${p.yr}</div></div>
   <div class="hero"><img src="${cur[0]}" alt="${esc(p.t)}, main view" data-i="0" onload="if(this.naturalWidth/this.naturalHeight>1.85)this.style.aspectRatio=this.naturalWidth+'/'+this.naturalHeight"></div>${ph?`<div class="cap">Completed building photography${p.n?", followed by design renderings":""}</div>`:""}
-  </div></div>${sec("project",(p.txt?`<p class="lead">${esc(p.txt)}</p>`:"")+(p.det?`<p><i>${esc(p.sub)}<span class="dot">.</span></i> ${esc(p.det)}</p>`:""))}${(V[p.s]||[]).map(v=>job(v[1],`<video class="vid" controls preload="none" playsinline poster="video/${v[0]}.jpg" src="${VB}video/${v[0]}.mp4"></video>`).replace('class="rs jb"','class="rs jb vrow"')).join("")}${SWREV.some(r=>r.s===p.s)?job("qa/qc review",`<p>The construction set for this project was reviewed sheet by sheet in Envision 365, the drawing review software I build. <a href="#software">How the review works</a></p>`):""}${job("my role",`<p>${esc(p.role)}</p>`)}${p.loc?job("location",`<p>${esc(p.loc)}</p>`):""}${p.area?job("size",`<p>${esc(p.area)}</p>`):""}${p.rec?job("recognition",`<p>${esc(p.rec)}</p>`):""}${ph?job("photography",`<p>${esc(ph[1])}</p>`):""}
+  </div></div>${sec("project",(p.txt?`<p class="lead">${esc(p.txt)}</p>`:"")+(p.det?`<p><i>${esc(p.sub)}<span class="dot">.</span></i> ${esc(p.det)}</p>`:""))}${(V[p.s]||[]).map(v=>job(v[1],`<video class="vid" controls preload="none" playsinline poster="video/${v[0]}.jpg" src="${VB}video/${v[0]}.mp4"></video>`).replace('class="rs jb"','class="rs jb vrow"')).join("")}${job("my role",`<p>${esc(p.role)}</p>`)}${p.loc?job("location",`<p>${esc(p.loc)}</p>`):""}${p.area?job("size",`<p>${esc(p.area)}</p>`):""}${p.rec?job("recognition",`<p>${esc(p.rec)}</p>`):""}${ph?job("photography",`<p>${esc(ph[1])}</p>`):""}
   <div class="rs"><div class="rl"></div><div class="rc"><div class="gal">${cur.slice(1).map((s,k)=>`<button data-i="${k+1}" aria-label="Open image ${k+2}"><img src="${s}" alt="${esc(p.t)}, view ${k+2}" loading="lazy"></button>`).join("")}</div>
   <div class="pn"><a href="#p-${pv.s}"><small>Previous</small>${esc(pv.t)}</a><a href="#p-${nx.s}" style="text-align:right"><small>Next</small>${esc(nx.t)}</a></div></div></div></article>`;
   app.querySelectorAll("[data-i]").forEach(e=>e.onclick=()=>open(+e.dataset.i));
@@ -1698,35 +1788,244 @@ lb.onclick=e=>{if(e.target===lb)lb.classList.remove("on")};
 let tx=null;lb.addEventListener("touchstart",e=>{tx=e.touches[0].clientX},{passive:true});lb.addEventListener("touchend",e=>{if(tx===null)return;const d=e.changedTouches[0].clientX-tx;tx=null;if(Math.abs(d)>40)step(d<0?1:-1)});
 document.addEventListener("keydown",e=>{if(!lb.classList.contains("on"))return;if(e.key==="Escape")lb.classList.remove("on");if(e.key==="ArrowLeft")step(-1);if(e.key==="ArrowRight")step(1)});
 let lastH="work",workY=0;
-const SWAPPS=[
- {no:"S-01",k:"Firm operations",t:"Command Center",img:"cc",tag:"Your projects, your people, the employee manual and time off, all in one place, at the desk and on the phone.",
-  pts:[["Every project, one search","Each job with its phase, team and deadlines. Find any project by name, number or client."],["The whole team","Who is on each project, who is in the office today, the org chart and every contact."],["The employee manual answers back","Ask in plain English and the answer comes from the firm's own handbook."],["Time off and timesheets","Request time off and it goes to your supervisor and onto the calendar. Holidays and approved PTO fill your timesheet."]],
-  meta:"Windows desktop and iPhone &nbsp;·&nbsp; Electron and Node",demo:"demo/command-center/index.html",demoAs:[["Principal","mlindqvist"],["Staff","hkowalski"]],cap:"Shown with Voss Hale Architecture, a fictional firm. Names, projects and figures are illustrative.",vid:"video/software/command-center-tour.mp4"},
- {no:"S-02",k:"Project record",t:"Project Dashboard",img:"pd",tag:"See the whole project. Find the current set. Read from the project drive exactly as it is filed.",
-  pts:[["See the whole project","Drawings, sets, specs, RFIs, ASIs, change orders and submittals, laid out from the folder as it is."],["Find the current set","The latest sheet for every discipline, each ASI, RFI and addendum applied, as one PDF."],["Close out old projects","Signed sets and record drawings for any past job, without finding the person who ran it."],["Keep the team current","What changed, what is open and what is due, refreshed every 15 minutes."]],
-  meta:"Windows desktop and iPhone &nbsp;·&nbsp; Flutter &nbsp;·&nbsp; nothing moved or renamed",phone:"demo/command-center/pd/index.html",cap:"Shown with Voss Hale Architecture, a fictional firm. Names, projects and figures are illustrative.",vid:"video/software/project-dashboard-tour.mp4"},
- {no:"S-03",k:"Drawing review",t:"QA/QC drawing review",img:"review-elevation-marks",tag:"A QA/QC review of the full construction set before it goes out: every sheet and every discipline checked for coordination, code and missing information, with each comment marked on the sheet it belongs to.",
-  pts:[["Coordination across disciplines","Door tags against the schedule, callouts to sheets that do not exist, room names and finishes, specs against drawings, structure against architecture."],["Code checked to your edition","The IBC and local amendments in the edition the set names. Likely code items are listed first, for the design team to confirm."],["Marked up like a senior reviewer","Each mark stands on the item. Its number leads to the comment and the recommended correction, sorted as must fix, coordination, question or minor."],["Trained on real projects","It learns from finished jobs: their RFIs, ASIs and addenda show what a review should have caught, and each miss becomes a new check."]],
-  meta:"Envision 365 &nbsp;·&nbsp; Python &nbsp;·&nbsp; IBC base with local amendments",cap:"Sheet A2.01, Community Micro Hospital: exterior elevation with review marks. Project, firm and place names removed."}];
 const SWREV=[
- {"s": "", "img": "review-micro-hospital", "yr": "Micro hospital", "t": "Community Micro Hospital", "d": "<b>725 comments</b> on 140 of 155 sheets. Shown: roof plan with corrected cricket lines drawn on the plan."},
- {"s": "", "img": "review-medical-office", "yr": "Medical office", "t": "Orthopedic Medical Office Building", "d": "<b>517 comments</b> on 104 of 115 sheets. Shown: exterior wall details with the comment list."},
- {"s": "", "img": "review-municipal", "yr": "Municipal", "t": "Municipal Complex", "d": "<b>164 comments</b> on 66 of 79 sheets. Shown: HVAC schedules with cells marked."},
- {"s": "a2h-vumc", "img": "rev-26265", "yr": "Imaging", "t": "Vanderbilt University Medical Center Modular MRI", "d": "<b>67 comments</b> on 19 sheets of a 33-page set. Earlier review style."}];
-function software(){
-  const IM=n=>`img/software/${n}.jpg`;
-  app.innerHTML=`<section class="pg sw2"><div class="rail top">${sec("",`<a class="back" href="#work">← All work</a><h2>${kern("Software","LG")}</h2><p class="swl">Tools I design and build for the parts of practice I know best: <b>running the firm, finding the current set and checking drawings before they go out.</b> Each one started as a problem on a real project.</p>`)}</div>
-  <div class="rail">${SWAPPS.map(a=>`<div class="rs swx"><div class="rl">${a.no}</div><div class="rc"><p class="swe">${a.k}</p><h3 class="swt">${a.t}</h3><p class="swg">${a.tag}</p>
-   <div class="swb"><figure class="swf"><div class="sim"><img src="${IM(a.img)}" alt="${a.t} screen">${a.vid?`<button type="button" class="pl" data-v="${a.vid}">Watch the tour</button>`:""}${a.phone?`<div class="phn"><iframe src="${a.phone}" title="Project Dashboard live demo" loading="lazy"></iframe></div>`:""}</div><figcaption>${a.cap}</figcaption></figure>
-   <div><ul class="swp">${a.pts.map(p=>`<li><b>${p[0]}</b>${p[1]}</li>`).join("")}</ul>${a.demo?`<div class="swd"><a class="cta swdb" href="${a.demo}" target="_blank" rel="noopener">Try the live demo ${AR}</a><span>Open as ${a.demoAs.map(x=>`<a href="${a.demo}?u=${x[1]}" target="_blank" rel="noopener">${x[0]}</a>`).join(" · ")}</span></div>`:""}${a.phone?`<div class="swd"><a class="cta swdb" href="${a.phone}" target="_blank" rel="noopener">Open the phone app ${AR}</a></div>`:""}</div></div>
-   ${a.no==="S-03"?`<div class="sws"><div><b>4</b><span>Reviews shown</span></div><div><b>1,473</b><span>Comments</span></div><div><b>385</b><span>Pages</span></div></div>
-   <div class="swr">${SWREV.map(r=>`<div class="swc"><a class="im" ${r.s?`href="#p-${r.s}" aria-label="View the ${r.t} project"`:`href="${IM(r.img)}" target="_blank" rel="noopener" aria-label="Open the ${r.t} sheet image"`}><img src="${IM(r.img)}" alt="${r.t} review markup"><span class="imx">${r.s?"View the project":"Enlarge"}</span></a><a ${r.s?`href="#p-${r.s}"`:""}><small><span>${r.s?`<i>${(P.find(p=>p.s===r.s)||{}).no||""}</i> · `:""}${r.yr}</span><span>Review</span></small><h4>${r.t}</h4><p>${r.d}</p>${r.s?`<span class="go">View the project →</span>`:""}</a></div>`).join("")}</div>
-   <p class="swn">Three sets are shown with names changed and logos, seals and location maps removed. Drawings were prepared by others, and all rights remain with their owners. Comments come from software and AI readers and are for the design team to confirm; they are not a licensed professional's review.</p>`:""}
-   </div></div>`).join("")}</div></section>`;
-  app.querySelectorAll(".swf .pl[data-v]").forEach(b=>b.onclick=()=>{const w=b.closest(".sim"),im=w.querySelector("img");const v=document.createElement("video");v.src=b.dataset.v;v.controls=true;v.autoplay=true;v.muted=true;v.playsInline=true;v.poster=im.src;v.className="swv";im.replaceWith(v);b.remove();v.play().catch(()=>{});});
-  const fit=()=>app.querySelectorAll(".phn").forEach(f=>{const i=f.querySelector("iframe");if(i)i.style.transform="scale("+(f.clientWidth/393)+")"});fit();addEventListener("resize",fit);
+ {"img":"review-micro-hospital","yr":"Micro hospital","t":"Community Micro Hospital","d":"<b>725 comments</b> on 140 of 155 sheets. Shown: roof plan with corrected cricket lines drawn on the plan."},
+ {"img":"review-medical-office","yr":"Medical office","t":"Medical Office Building","d":"<b>517 comments</b> on 104 of 115 sheets. Shown: exterior wall details with the comment list."},
+ {"img":"review-municipal","yr":"Municipal","t":"Municipal Complex","d":"<b>164 comments</b> on 66 of 79 sheets. Shown: HVAC schedules with cells marked."}];
+const SWLONG={
+"drawing-review":`<p>A door sits on one sheet. The rating of the wall around it sits on another, and the hardware is in the spec book. Envision 365 reads the whole set before it goes out, then checks each piece against the others.</p>
+<p>Code goes first. It pulls the text, tags and schedules off each sheet, runs the numbers and compares one sheet with the next. What code cannot settle goes to AI readers, one for each trade: life safety, architecture, civil, structure, mechanical, plumbing, electrical and the rest.</p>
+<p>A second pass takes every reader comment back to the drawing and drops the ones that do not hold up. Then the marks go on the sheet, each one sitting on the item it is about.</p>
+<p>You get the set back as a PDF. Each number on the drawing leads to a comment and a recommended correction. Must-fix items come first, then coordination, questions and minor items.</p>
+<p>It has been run on complete sets for a micro hospital, a medical office building and a municipal complex, and it learns from finished jobs. RFIs, ASIs and addenda show what a review should have caught.</p>
+<p>Comments are for the design team to confirm. Your architect and engineers of record decide what to do with each one.</p>`,
+"command-center":`<p>A principal wants to know where every job stands. A project manager wants to know who has room next month. Command Center answers both from the same screen.</p>
+<p>Every project is listed with its phase, team and deadlines. Staff plan their hours eight weeks out, one number per project per week, and the total sits beside the hours they have after holidays and approved time off. You see who is overbooked before it becomes a problem.</p>
+<p>Timesheets arrive with holidays and approved time off already filled in. A time off request goes to the supervisor and lands on the calendar. Ask the employee manual a question in plain English and the answer comes from the firm's own handbook.</p>
+<p>Fee forecasts and invoices are in the same system, at the desk and on the phone. Each firm gets its own build, made around its projects, its data and its brand.</p>`,
+"project-dashboard":`<p>A project folder can hold thousands of files, filed by many hands over many years. Project Dashboard reads that folder as it is and lays the job out on one screen: drawings, sets, specifications, RFIs, ASIs, change orders and submittals.</p>
+<p>Ask for the current set and it finds the latest sheet for every discipline, applies each ASI, RFI and addendum, and puts it together as one PDF.</p>
+<p>It works on old jobs too. Signed sets, closeout sets and record drawings come up without tracking down the person who ran the project.</p>
+<p>Open the phone app on the way to a site meeting and it shows what is waiting on you: open RFIs, pending change orders and how far along the building is. Nothing on the drive is moved or renamed.</p>`};
+const SWMORE={
+"command-center":[["Projects","Every job with its number, phase, team and deadlines, found by name, number or client."],["Project teams","Who is on each project and in what role."],["Project map","The firm's work by location."],["Eight-week plan","Hours by project and week against the hours each person has."],["Timesheets","Daily hours, with holidays and time off filled in and supervisor approval."],["Schedule","Deadlines and tasks by week, month and year."],["People","Employees, org chart, contacts and the office plan."],["HR","Time off requests, balances and the employee manual."],["Finance","Fee forecasts, invoices and payments."]],
+"project-dashboard":[["Drawings and sets","Every issue of the set, by discipline and date."],["Current set","The latest version of each sheet in one PDF."],["RFIs","What is open and who it is waiting on."],["ASIs and addenda","Each one applied to the sheets it changes."],["Change orders and submittals","Pending and closed, beside the drawings they affect."],["Specifications","The project manual with the rest of the record."],["Project status","Percent built against percent of time used."],["Closeout","Signed sets and record drawings for past jobs."],["Phone app","Your projects and what needs an answer today."]]};
+/* Status from Envision agent_roster.json, specialist_roles.json and QUEUE.json, Dec 25 2026. A label changes here only when the queue says so. */
+const SWAG=[
+ {t:"Discipline readers",st:"Working now",n:"One AI reader for each trade. Each is briefed for the building type: hospital, surgery center, imaging, medical office, K-12, higher education, hotel, industrial or tenant interiors.",a:[
+  ["General and life safety","Code summary against the plans: occupant loads, exit count and separation, travel distance, rated assemblies, fixture counts, and the sheet index against the set."],
+  ["Architectural","Plans against enlarged plans, elevations and schedules. Doors, wall types, finishes, ceilings, roof details, accessible clearances and every callout."],
+  ["Architectural site","Accessible parking and routes, entrances, canopies, site walls, and agreement with the civil sheets."],
+  ["Civil","Grading and accessible slopes, storm structures against their schedule, utility sizes and crossings, fire access and erosion control."],
+  ["Landscape","Plant counts against the schedule, planting over utilities and in sight lines, screening and irrigation."],
+  ["Structural","Load path and connections, foundations, framed openings, rooftop unit support, member marks against schedules and special inspections."],
+  ["Mechanical","Every scheduled unit found on plan and the reverse. Ventilation, duct sizes, fire and smoke dampers, controls and service clearance."],
+  ["Plumbing","Fixtures against the schedule and the code count, pipe sizes and slopes, risers, backflow, roof and overflow drains."],
+  ["Electrical","One-line against panel schedules against plans. Feeders and breakers, emergency power, egress lighting and grounding."],
+  ["Fire protection","Hazard classifications by area, water supply, risers and zones, head types, and the fire department connection against civil."]]},
+ {t:"Calculations and code checks",st:"Working now",n:"These are code, with no AI in the arithmetic. The readers are handed the result.",a:[
+  ["Cross-discipline","Dimension strings that do not close, architectural grids against structural, equipment power that differs between sheets, heavy units missing from structure."],
+  ["Egress","Occupant load, exit width, travel distance, common path and dead ends as the sheets state them, set against the IBC tables."],
+  ["Doors and callouts","Door tags against the schedule, clearances, ceiling tags, and callouts to sheets or details that do not exist."],
+  ["Naming","One item called two names, and one title used on several details."],
+  ["Drafting standards","Title blocks, sheet numbers, scales, north arrows, tags and note style."],
+  ["Acoustics","The STC of each wall type against the two rooms it separates."],
+  ["Structural","Design criteria, seismic and load values, and member sizes against schedules."],
+  ["HVAC","Duct sizing, ventilation rates and equipment schedules."],
+  ["Plumbing and medical gas","Fixture units, pipe sizing, storm and gas loads."],
+  ["Electrical and sprinkler","Panel loads, feeder and breaker sizes, and sprinkler values."],
+  ["Envelope","Insulation and glazing values against the energy code for the climate zone."],
+  ["Civil and site","Grades, hydraulics, parking counts and aisle widths."],
+  ["Landscape","Plant counts, schedules and irrigation."]]},
+ {t:"Quality control",st:"Working now",n:"What a comment has to get through before it lands in your set.",a:[
+  ["Second look","Reads every AI comment again beside the sheet and marks it confirmed, wrong, duplicate or needs another sheet."],
+  ["Placement","Stops the review set when a mark does not sit on the item its comment names."],
+  ["Earlier comments","Takes the last round of comments to the new set and reports each as fixed, still open or unable to verify."],
+  ["Revision compare","Pairs the sheets of two sets and finds what changed, clouded or not."],
+  ["Detail matcher","Answers a missing detail with the best match from a standard detail library, or says to draw a new one."]]},
+ {t:"Specialist readers",st:"In testing",n:"AI readers and engines that take one subject across several trades. Each has run on real sets, only a few so far.",a:[
+  ["Cross-discipline","One floor or the roof at a time, with all six trades on the table. Units against framing, ducts against ceilings, devices in the wrong room."],
+  ["Life safety","Occupant loads, exits, rated walls and door ratings read together as one subject."],
+  ["Doors and hardware","Hardware sets against how each door works, ratings against walls, swings and access control."],
+  ["Envelope, thermal and moisture","Follows the air barrier and insulation through every section and names each place they stop."],
+  ["Envelope, exterior code","Wall, roof and glazing types as drawn against what the code sheet says they are."],
+  ["Lighting","Calculated light levels beside the plans, plus emergency lighting and controls."],
+  ["Interiors","Finish schedules and plans, casework, wall protection, transitions and interior elevations."],
+  ["Missing information","Reads the set the way a bidder does and lists what they would have to ask."],
+  ["Technology and fire alarm","Devices, panels and pathways against power, sprinkler and mechanical."],
+  ["Equipment","Medical, imaging, food service and elevator equipment against the power, water, structure and access each one needs."],
+  ["Constructability","Build order, crane and crew access, tolerances, and work that no trade is shown to do."],
+  ["Light level calculation","Levels by room and across the site, from the fixture schedule and photometric files."],
+  ["Specifications","Materials and values on the drawings against their spec sections."]]}];
+const SWDEV=[
+ {t:"Roof and storm drainage",st:"In development",a:[
+  ["Roof reader","Drains, scuppers, hips, valleys, slope notes, and deck and parapet heights from the plan, sections and structural sheets."],
+  ["Roof geometry","Slope of every plane and valley, insulation build-up, parapet left above the roof, curb and scupper heights."],
+  ["Roof rules by material and place","Minimum slope by membrane, insulation by climate zone, snow, wind, ice and local amendments."],
+  ["Storm drainage by address","Local rainfall and method, then every drain, leader, overflow and outlet sized."],
+  ["Roof markup and calculation page","Fixes drawn on the roof plan with the arithmetic behind them."],
+  ["Corrected roof sketches","A new cricket, drain or scupper drawn beside the comment."]]},
+ {t:"Rooms, ceilings and interiors",st:"In development",a:[
+  ["Finish schedules","Every room row and finish code, including the schedule layouts it cannot read yet."],
+  ["Ceiling heights","Each height tag tied to the room it stands in."],
+  ["Room record","Number, name, area, finishes, ceiling, doors, occupancy and equipment in one line, with the sheet each came from."],
+  ["Room conflicts","Where the floor plan, finish plan, ceiling plan and door schedule disagree about one room."],
+  ["Interior elevations and casework","Mounting heights, outlets, counters, knee space, and rooms with no elevation."],
+  ["Restrooms","Stall sizes, grab bars, mirrors, dispensers and drinking fountains, from plan to elevation to schedule."],
+  ["Floor transitions","Every change of floor has a transition, and the heights work."],
+  ["Small items","Room signs, extinguisher cabinets, corner guards, shades, lockers and access panels: scheduled, counted and backed."],
+  ["Hospital lessons","Vision panels in cross-corridor doors, gas cylinders and pumps in one room, and the outline of the licensed area."]]},
+ {t:"Walls, ratings and details",st:"In development",a:[
+  ["Wall type schedules","Rating, layers and height read off every wall type."],
+  ["Rated walls on plan","The legend pattern for each rating tied to the walls that carry it."],
+  ["Rating trail","Code summary, life safety plan, wall type, door and head-of-wall detail all say the same rating."],
+  ["Wall height and firestopping","Rated walls that run to structure, and a tested system where pipes and ducts pass through."],
+  ["Head, jamb and sill","The three details of one opening read against each other."],
+  ["Layer tracing","Air barrier, insulation, vapor retarder and flashing followed from base to parapet."],
+  ["Connection list","Every place two assemblies meet, and whether a detail covers it."],
+  ["Suggested callouts","A bubble on the sheet where a detail is missing, with the library detail beside it."],
+  ["Original and corrected detail","The detail as drawn and the corrected one, side by side."],
+  ["Detail library","New standard details for the conditions that have none on file."],
+  ["Exterior conditions","Doors, corners, soffits, louvers and wall items: the detail exists, is called out and keeps water out."]]},
+ {t:"Coordination between trades",st:"In development",a:[
+  ["Revit model clash","Reads the linked Revit models, ranks what hits what and points to the plan and section."],
+  ["Same item, same place","Two sheets lined up on their gridlines, to check that a thing drawn on both stands in one spot."],
+  ["Trades over the plan","Ceiling, ducts, beams and lights laid over each other by grid."],
+  ["Equipment record","Each unit followed through framing, opening, power, gas, water and drain."],
+  ["Heights and stacking","Floor levels, stairs, shafts and elevators agree on every plan, section and elevation."],
+  ["Fire alarm devices","Devices one trade drew that never reached the fire alarm sheets."],
+  ["Demolition against new work","What comes out is replaced, patched or capped, and existing and new are told apart."],
+  ["Enlarged and typical plans","Which rooms a typical plan already covers, asked before anything is called missing."],
+  ["Dimensions for layout","Dimensions a contractor can build from, and clear sizes that still work after finishes."]]},
+ {t:"More checks by trade",st:"In development",a:[
+  ["Grease waste","A grease line that ends at an interceptor shown on plumbing or civil."],
+  ["Planting details","Each kind of plant in the list has its planting detail in the set."],
+  ["Plant tags","Tags drawn as a code over a count."],
+  ["Mechanical, structural and electrical rules","Each calculation judged by eye and tuned rule by rule."],
+  ["Envelope rules","The insulation check on its own, and the air barrier check rebuilt."],
+  ["Addenda reader","Reissued sheets matched to their page, and every addendum item listed with the words that changed."],
+  ["Scanned sets","Sheet numbers read from scanned engineering pages."]]},
+ {t:"Comments and answers",st:"In development",a:[
+  ["Answers with the questions","Every question comes with the answer a senior engineer of that trade would give."],
+  ["Senior reviewer questions","59 standing questions: 14 answered by code, 45 by the readers."],
+  ["Who and when","For each check: who is responsible, at which phase it is due, and what its absence means."],
+  ["Contractor's read of the notes","Finds notes that cannot be bid or built as written and proposes the wording."],
+  ["RFI and change order risk","Comments ranked by the chance they turn into an RFI or change order."],
+  ["One comment per problem","A single comment that names every trade it touches."],
+  ["Before and after","Each comment on the next set marked fixed, partly fixed or open, with both sheets side by side."],
+  ["SD and DD sets","What is due at this phase, what is missing and which details are still to draw."],
+  ["False alarm repair","Checks that raise too many wrong items are fixed and measured again."],
+  ["New markup style","Cleaner marks, with checks that stop a set when marks overlap or miss."]]},
+ {t:"Cost and construction",st:"In development",n:"First versions are written and are not in the app yet.",a:[
+  ["Quantity takeoff","Areas, walls, structure, MEP and site measured by scale, each tied to its sheet."],
+  ["Construction estimate","Prices the takeoff and sets cost per square foot by system beside similar buildings."],
+  ["Cost range","Low, likely and high, and what drives the spread."],
+  ["Construction schedule","Activities, durations and the critical path from the takeoff and building type."],
+  ["Budget and progress","Budget against committed and spent, with a flag when a line runs over."],
+  ["Bid leveling","Bids lined up against the scope: gaps, overlaps and adjusted totals."],
+  ["Submittals","The register built from the specs, and each submittal checked against spec, drawings and addenda."],
+  ["RFI answers","A draft answer from the set, specs and earlier RFIs with the sheet cited, or a plain no."],
+  ["Change events","Change requests drafted from ASIs, RFIs and revised sheets, with cost and days."],
+  ["Contract screen","Risk clauses listed in plain language, for your attorney to read."]]},
+ {t:"Next in line",st:"Planned",n:"Named and waiting. None of these is started.",a:[
+  ["Fixes back to Revit","Corrections your team approves, sent back to the model."],
+  ["Sheets from the Revit model","Sheet lists and schedules pulled from the model and compared with the issued set."],
+  ["Healthcare rooms","Every room against its type: hand-washing, clear floor area, medical gas outlets, nurse call and door width."],
+  ["Program against plan","The room list and areas of the program against what is drawn."],
+  ["Site access and drives","Drive widths, stacking, loading berths, EV and bicycle stalls, and one unbroken accessible route."],
+  ["Zoning","Chicago first, then other cities."],
+  ["Bid documents","Divisions 00 and 01 against the drawings: alternates, unit prices, allowances and special inspections."],
+  ["Site logistics and long lead","Staging, access and work limits, and long-lead equipment against the schedule."],
+  ["Cost and days on every comment","What each item could cost if it is found in the field."],
+  ["Live job numbers","Estimate, cost per square foot and schedule refreshed with every set."],
+  ["Phasing","Construction sequence and critical path on the job page."],
+  ["Pay applications","The arithmetic, each line against the schedule of values, stored materials and retainage."],
+  ["Closeout register","Manuals, warranties, attic stock and training from the spec book, ticked as received."],
+  ["Record set check","The record set against the last review: built as fixed or still open."],
+  ["Ask the drawings","A question answered from the sheets, schedules and specs, with the source shown."],
+  ["Sheet map","What every sheet points to and what points back at it."],
+  ["Report builder","Pick the parts of the review PDF you want and build it."],
+  ["Library search","One search over specs, products, details, code books and past RFIs."]]}];
+const SWCAP="Shown with Voss Hale Architecture, a fictional firm. Names, projects and figures are illustrative.";
+const CC="demo/command-center/";
+const SWN=[{h:"envision-365",k:"Drawing review",t:"Envision 365",need:"Check the drawings"},{h:"command-center",k:"Firm operations",t:"Command Center",need:"Run the firm"},{h:"project-dashboard",k:"Project record",t:"Project Dashboard",need:"Find the current set"}];
+/* Sheet A2.01, Community Micro Hospital: the six comments from the review set, x and y in percent of the image */
+const PINS=[["01",23.3,10.4,"Signage","Signs are drawn here and on G0.6, but the project manual has no signage section.","Add a signage section, or note the item as by owner."],["02",77.3,20.7,"Roof screen","The detail sends the reader to the specs for the screen wall. No spec covers it.","Add a screen wall section, or name the panel system in an existing one."],["03",87,26.3,"Window at brick","No head, jamb or sill detail for window type A in this brick.","Add window and storefront jamb details at brick and fiber cement."],["04",32.8,49.8,"Illuminated sign","The exterior lit signs have no power. The electrical plan feeds only the lobby and monument signs.","Show the sign circuits and junction boxes on E2.1."],["05",76.4,87,"Control joints","Structural leaves the masonry control joints to the architect. None are shown on the elevations.","Show control joint locations on the elevations."],["06",72.6,93.1,"Canopy steel","Structural notes call for galvanized steel outdoors. The spec says shop prime, and the canopy has no finish note.","Make the notes and the spec agree on the canopy finish."]];
+const nwIm=n=>`img/software/${n}.jpg`,nwK=s=>kern(s,"LG");
+const nwSheet=()=>`<div class="sheet"><img src="${nwIm("review-elevation-marks")}" alt="Exterior elevation of a micro hospital with six numbered review marks">${PINS.map((q,i)=>`<button type="button" class="pin" data-p="${i}" style="left:${q[1]}%;top:${q[2]}%" aria-label="Comment ${q[0]}, ${q[3]}">${q[0]}</button>`).join("")}</div>`;
+const nwTour=(v,p)=>`<div class="sim"><img src="${p}" alt="" loading="lazy"><button type="button" class="pl" data-v="${v}">Watch the one-minute tour</button></div>`;
+const nwNext=h=>{const k=SWN.findIndex(x=>x.h===h);return `<div class="nx two">${[1,2].map(d=>SWN[(k+d)%3]).map(x=>`<a href="#${x.h}"><span>${x.need}</span><b>${x.t}</b></a>`).join("")}</div>`};
+const nwTop=(h,t1,t2,l)=>`<a class="back" href="#software">← All software</a><div class="dh1"><h2>${nwK(t1)} <span class="o">${nwK(t2)}</span></h2><p class="lede">${l}</p></div>`;
+const nwShell=(c,x="")=>{app.innerHTML=`<section class="pg sw2 nw ${x}"><div class="rail top">${sec("",c)}</div></section>`;nwWire()};
+function nwWire(){
+  const set=i=>{const q=PINS[i];app.querySelectorAll(".pin").forEach(b=>{const on=+b.dataset.p===i;b.classList.toggle("on",on);b.setAttribute("aria-pressed",on)});const c=app.querySelector(".cc");if(c)c.innerHTML=`<p class="swe"><em>${q[0]}</em> ${q[3]}</p><p class="ci">${q[4]}</p><p class="cf"><b>Correction</b>${q[5]}</p>`;app.querySelectorAll(".wk li").forEach((l,k)=>{l.classList.toggle("on",k===i);l.querySelector("button").setAttribute("aria-expanded",k===i)})};
+  app.querySelectorAll("[data-p]").forEach(b=>b.onclick=()=>set(+b.dataset.p));if(app.querySelector(".pin"))set(3);
+  app.querySelectorAll("[data-to]").forEach(b=>b.onclick=()=>{const e=document.getElementById(b.dataset.to);if(e)window.scrollTo({top:e.getBoundingClientRect().top+scrollY-90,behavior:"smooth"})});
+  app.querySelectorAll(".pl[data-v]").forEach(b=>b.onclick=()=>{const w=b.closest(".sim"),im=w.querySelector("img"),v=document.createElement("video");Object.assign(v,{src:b.dataset.v,controls:true,autoplay:true,muted:true,playsInline:true,poster:im.src,className:"swv"});im.replaceWith(v);b.remove();v.play().catch(()=>{})});
+  app.querySelectorAll("[data-role]").forEach(b=>b.onclick=()=>{app.querySelector(".live iframe").src=CC+"index.html?u="+b.dataset.role;app.querySelectorAll("[data-role]").forEach(x=>x.setAttribute("aria-pressed",x===b))});
+  const fit=()=>app.querySelectorAll("[data-w]").forEach(f=>{const i=f.querySelector("iframe");if(i&&f.clientWidth)i.style.transform=`scale(${f.clientWidth/+f.dataset.w})`});fit();
+  if(!nwWire.on){nwWire.on=1;addEventListener("resize",()=>app.querySelectorAll("[data-w]").forEach(f=>{const i=f.querySelector("iframe");if(i&&f.clientWidth)i.style.transform=`scale(${f.clientWidth/+f.dataset.w})`}))}
 }
-
+function software(){
+  nwShell(`<div class="nh"><div class="nhl"><h2><span class="o">${nwK("Software")}</span><br>${nwK("built from")}<br>${nwK("practice")}</h2><p class="lede">Three tools I designed and built. Each one started as a problem on a real project.</p></div>
+  <div class="nhr" aria-hidden="true"><i class="arc"></i><div class="cut"><img src="${nwIm("review-elevation-marks")}" alt=""></div><i class="wd"></i><img class="hs" src="${nwIm("v/over")}" alt=""><div class="hp"><img src="${nwIm("v/ph-proj")}" alt=""></div></div></div>
+  <div class="nx">${SWN.map(x=>`<a href="#${x.h}"><span>${x.need}</span><b>${x.t}</b></a>`).join("")}</div>
+  <div class="f1"><div class="ft"><p class="swe">Drawing review</p><h3><a href="#envision-365">${nwK("Envision 365")}</a></h3><p>Reads the whole construction set before it goes out, checks every trade against the others and marks each problem on the sheet.</p></div><div class="fs"><div><b>1,406</b>comments</div><div><b>349</b>sheets</div><div><b>3</b>complete sets</div></div></div>
+  <div class="fd">${nwSheet()}<div class="cc" aria-live="polite"></div></div>
+  <div class="bt"><a class="cta s" href="#envision-365">Open Envision 365 ${AR}</a><span>Select any number on the drawing to read the comment.</span></div>
+  <div class="f2"><a class="scx" href="#command-center" aria-label="Open Command Center"><img class="a" src="${nwIm("v/over")}" alt="Command Center overview with the eight-week plan"><img class="b" src="${nwIm("v/sched")}" alt="Command Center schedule"></a><div class="ft"><p class="swe">Firm operations</p><h3><a href="#command-center">${nwK("Command Center")}</a></h3><p>Who has room next month, what is due this week and where every job stands, on one screen.</p><ul><li>Staff planned eight weeks ahead</li><li>Timesheets that fill in time off</li><li>Answers from the firm's own handbook</li></ul><a class="cta s" href="#command-center">Try the live demo ${AR}</a></div></div>
+  <div class="f3"><div class="ft"><p class="swe">Project record</p><h3><a href="#project-dashboard">${nwK("Project Dashboard")}</a></h3><p>Reads the project folder as it is filed and finds the current sheet for every discipline, in the office or on the site.</p><ul><li>RFIs and change orders waiting on you</li><li>Current set as one PDF</li><li>Nothing on the drive moved or renamed</li></ul><a class="cta s" href="#project-dashboard">Try the live demo ${AR}</a></div><a class="phs" href="#project-dashboard" aria-label="Open Project Dashboard"><i class="arc"></i>${["home","proj","Drawings"].map(x=>`<span class="ph"><img src="${nwIm("v/ph-"+x)}" alt="" ></span>`).join("")}</a></div>
+  <p class="cap2">Command Center and Project Dashboard are shown with Voss Hale Architecture, a fictional firm.</p>`,"land");
+}
+const SWQ=[["Working now","now"],["In testing","test"],["In development","dev"],["Planned","plan"]];
+function swList(st){
+  const G=[...SWAG,...SWDEV].filter(g=>g.st===st);
+  return G.map(g=>`<div class="ag"><div class="agh"><h5>${g.t}</h5>${g.n?`<p>${g.n}</p>`:""}</div><div class="agl">${g.a.map(x=>`<details><summary>${x[0]}</summary><p>${x[1]}</p></details>`).join("")}</div></div>`).join("");
+}
+function envision(){
+  const n=x=>[...SWAG,...SWDEV].filter(g=>g.st===x).reduce((a,g)=>a+g.a.length,0);
+  nwShell(`${nwTop("envision-365","Envision","365","Drawing review for architects and engineers. It reads the full construction set before it goes out and marks what does not agree.")}
+  <div class="tabs">${[["e-see","See it work"],["e-how","How it runs"],["e-set","Sample sets"],["e-chk","What it checks"]].map(x=>`<button type="button" data-to="${x[0]}">${x[1]}</button>`).join("")}<button type="button" data-to="e-chk" data-st="In development">In development</button></div>
+  <div class="wk" id="e-see">${nwSheet()}<ol>${PINS.map((q,i)=>`<li><button type="button" data-p="${i}"><em>${q[0]}</em>${q[3]}</button><div class="wd2"><p>${q[4]}</p><p class="cf"><b>Correction</b>${q[5]}</p></div></li>`).join("")}</ol></div>
+  <p class="cap2">Sheet A2.01, Community Micro Hospital. Select a number on the drawing or a title in the list. Project, firm and place names removed.</p>
+  <div class="tx">${SWLONG["drawing-review"]}</div>
+  <h4 id="e-how">How a review runs</h4><ol class="st5">${[["Read","Every sheet is indexed. Text, tags and schedules come off the drawings."],["Check","Code compares sheet against sheet and runs the calculations."],["Question","A reader for each trade looks at what code could not settle."],["Confirm","Each comment goes back to the drawing. Wrong and repeated ones come out."],["Mark","Comments land on the item: must fix, coordination, question or minor."]].map((x,i)=>`<li><i>${i+1}</i><b>${x[0]}</b>${x[1]}</li>`).join("")}</ol>
+  <h4 id="e-set">Sample sets</h4><div class="ss">${SWREV.map(r=>`<a href="${nwIm(r.img)}" target="_blank" rel="noopener" aria-label="Open the ${r.t} sheet image"><img src="${nwIm(r.img)}" alt="${r.t} review markup" loading="lazy"><b>${r.t}</b><span>${r.d}</span></a>`).join("")}</div>
+  <h4 id="e-chk">What it checks</h4><p class="chl">Each agent or check has a single job, and its status is where it stands today. Every real set the software reads adds to the list.</p>
+  <div class="lg" role="group" aria-label="Status">${SWQ.map(([x])=>`<button type="button" data-st="${x}"><b>${n(x)}</b>${x}</button>`).join("")}</div><div class="agw"></div>
+  <p class="cap2 lgl">Sets are shown with names changed and logos, seals and location maps removed. Drawings were prepared by others, and all rights remain with their owners. Comments come from software and AI readers and are for the design team to confirm; they are not a licensed professional's review.</p>
+  ${nwNext("envision-365")}`,"dr");
+  const show=x=>{app.querySelector(".agw").innerHTML=swList(x);app.querySelectorAll(".lg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.st===x))};
+  app.querySelectorAll("[data-st]").forEach(b=>b.addEventListener("click",()=>show(b.dataset.st)));show("Working now");
+}
+const nwItems=h=>`<h4>What is in it</h4><div class="it">${SWMORE[h].map(x=>`<div><b>${x[0]}</b>${x[1]}</div>`).join("")}</div>`;
+const nwRow=(im,t,p,r)=>`<div class="fr ${r?"rv":""}"><img src="${nwIm(im)}" alt="${t} screen" loading="lazy"><div><h5>${t}</h5><p>${p}</p></div></div>`;
+function commandCenter(){
+  const small=innerWidth<=700;
+  nwShell(`${nwTop("command-center","Command","Center","Every project, every person and the hours ahead, at the desk and on the phone.")}
+  ${small?`<div class="lbar"></div>${nwTour("video/software/command-center-tour.mp4",nwIm("cc"))}
+  <p class="cap2">The live demo is laid out for a computer. <a href="${CC}index.html" target="_blank" rel="noopener">Open it anyway</a></p><p class="cap2">${SWCAP}</p>`:`<div class="lbar"><span class="ld">Live demo</span><span class="rol">View as <button type="button" data-role="mlindqvist" aria-pressed="true">Principal</button><button type="button" data-role="hkowalski" aria-pressed="false">Staff</button></span><a href="${CC}index.html" target="_blank" rel="noopener">Open full screen</a></div>
+  <div class="live" data-w="1440"><iframe src="${CC}index.html?u=mlindqvist" title="Command Center live demo"></iframe></div>
+  <p class="cap2">Click anything. Nothing you change is saved. ${SWCAP}</p>`}
+  <div class="tx">${SWLONG["command-center"]}</div>
+  ${nwRow("v/plan","Eight weeks ahead","One number per project per week. The total sits beside the hours each person has after holidays and approved time off.")}
+  ${nwRow("v/sched","Deadlines and time off together","Milestones, holidays and time off requests share one calendar, by week, month or timeline.",1)}
+  ${nwRow("v/org","Who to ask","The org chart shows who approves a timesheet, who leads a studio and how to reach them.")}
+  ${nwItems("command-center")}
+  ${small?"":`<h4>Tour</h4>${nwTour("video/software/command-center-tour.mp4",nwIm("cc"))}`}
+  ${nwNext("command-center")}`,"cmd");
+}
+function projectDashboard(){
+  nwShell(`${nwTop("project-dashboard","Project","Dashboard","The whole job on one screen, read from the project folder exactly as it is filed.")}
+  <div class="pdh"><div class="pdl"><h5>Three things to try</h5><ol><li><b>Open The Fenwick Nashville</b>See the RFIs and change orders waiting on the firm.</li><li><b>Tap Drawings</b>Browse the current set by discipline and see what was revised.</li><li><b>Tap More</b>Find contracts, calculations and the rest of the folder.</li></ol><a class="cta s" href="${CC}pd/index.html" target="_blank" rel="noopener">Open the phone app ${AR}</a></div>
+  <div class="pdc"><i class="arc"></i><div class="ph lv" data-w="393"><iframe src="${CC}pd/index.html" title="Project Dashboard phone app, live demo"></iframe></div></div>
+  <div class="pdr" aria-hidden="true">${["proj","Drawings"].map(x=>`<span class="ph"><img src="${nwIm("v/ph-"+x)}" alt=""></span>`).join("")}</div></div>
+  <p class="cap2">The large phone is a live demo. Nothing you change is saved. ${SWCAP}</p>
+  <div class="tx">${SWLONG["project-dashboard"]}</div>
+  <h4>At the desk</h4>${nwTour("video/software/project-dashboard-tour.mp4",nwIm("pd"))}
+  ${nwItems("project-dashboard")}
+  ${nwNext("project-dashboard")}`,"pdb");
+}
 const HCSET={"a2h-baptist":"Micro-hospital","a2h-oosm":"Orthopaedic clinic","a2h-orthosouth":"Ambulatory surgery","a2h-bmg":"Outpatient imaging","a2h-vumc":"Modular MRI","a2h-unioncity":"Medical office building","a2h-olivebranch":"Medical office building","a2h-marshall":"Public health","a2h-henderson":"Public health"};
 function healthcare(){
   cur=[];const no=x=>(P.find(p=>p.s===x)||{}).no||"";
@@ -1770,7 +2069,7 @@ function healthcare(){
 
 function route(){
   const h=location.hash.slice(1)||"work";lb.classList.remove("on");
-  const pages={about,resume,contact,map,software,healthcare},tab=pages[h]&&h!=="healthcare"?h:"work";
+  const pages={about,resume,contact,map,software,healthcare,"envision-365":envision,"drawing-review":envision,"command-center":commandCenter,"project-dashboard":projectDashboard},swp=["envision-365","drawing-review","command-center","project-dashboard"].includes(h),tab=swp?"software":pages[h]&&h!=="healthcare"?h:"work";
   const isWork=x=>!pages[x]&&!x.startsWith("p-");if(isWork(lastH))workY=scrollY;
   document.querySelectorAll("nav a").forEach(a=>a.id==="nav-"+tab?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
   if(pages[h])pages[h]();else if(h.startsWith("p-"))project(h.slice(2));else work();
