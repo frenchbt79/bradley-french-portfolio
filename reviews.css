@@ -56,3 +56,4 @@
 }
 @media (prefers-reduced-motion:reduce){.rvst.fly img,.rvst.fly .rvpin{transition:none}}
 .rvs button,.rvt button{display:flex;flex-direction:column;justify-content:flex-start;align-items:flex-start}
+.nw .rvf{font-size:max(16px,calc(var(--u)*18));line-height:1.5;color:var(--muted);margin:calc(var(--u)*34) 0 0;padding-top:calc(var(--u)*18);border-top:calc(var(--u)*3) solid var(--accent)}.rvf a{color:var(--ink);font-weight:600;text-decoration:none;border-bottom:2px solid var(--accent);margin-right:10px}.rvf a:hover{color:#c44a00}
