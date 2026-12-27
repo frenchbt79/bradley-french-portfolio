@@ -12,12 +12,17 @@
     document.body.appendChild(t); setTimeout(function(){ t.remove(); }, 2600); }
   var J = function(o, s){ return new Response(JSON.stringify(o), { status: s || 200, headers: { 'Content-Type': 'application/json' } }); };
   var F = window.fetch.bind(window);
+  // Recorded answers load as scripts, not by fetch, so the demo also opens from a folder on disk.
+  function rec(n){ return new Promise(function(ok, no){ var R = window.__PDREC || {}; if (R[n]) return ok(J(R[n]));
+    var s = document.createElement('script'); s.src = 'rec/' + n.replace(/\.json$/, '.js');
+    s.onload = function(){ s.remove(); ok(J(window.__PDREC[n])); }; s.onerror = function(){ s.remove(); no(new TypeError('Failed to fetch')); };
+    document.head.appendChild(s); }); }
   window.fetch = function(url, opt){
     var s = String(url && url.url || url), m = (opt && opt.method || 'GET').toUpperCase();
     if (!/\/api\//.test(s)) return F(url, opt);
     if (/\/api\/ipc/.test(s)) return Promise.resolve(J({ result: null }));
     if (m !== 'GET') { toast(); return Promise.resolve(J({ ok: true })); }
-    var f = file(s); if (f) return F(f);
+    var f = file(s); if (f) return /\.json$/.test(f) ? rec(M[norm(s)]) : F(f);
     if (/\/api\/pd\/(file|pdf|sheet|doc|open)/.test(s)) toast('Opening documents is not part of this demo');
     return Promise.resolve(J({ error: 'not in the demo' }, 404));
   };
@@ -36,16 +41,16 @@
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Voss Hale Projects">
-<meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#F2F2F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#F2F2F7">
 <link rel="apple-touch-icon" href="../icons/icon-180x180.png">
 <link rel="icon" href="../icons/icon-180x180.png">
 <title>Record</title>
-<link rel="stylesheet" href="pd.css?v=37">
+<link rel="stylesheet" href="pd.css?v=38">
 </head>
 <body>
 <header class="top" id="top">

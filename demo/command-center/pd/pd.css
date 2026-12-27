@@ -682,7 +682,7 @@ button.kv.tp .ch { position: absolute; right: 14px; top: 50%; transform: transla
 /* Light mode (2026-10-08): the phone's Light appearance, as Studio's phone app already follows it - this app
    stayed black. iOS grouped-list light palette. The hero, picture cards, document viewer and the floating top bar
    stay dark on purpose: white type over photos and drawings, and the reversed logo in the bar. */
-@media (prefers-color-scheme: light) {
+@media all {
   :root {
     --bg: #F2F2F7; --card: #FFFFFF; --fill: rgba(118,118,128,.12); --sep: rgba(60,60,67,.22); --bar: rgba(249,249,249,.9);
     --t1: #000000; --t2: #3C3C43; --t3: #6C6C70; --t4: #AEAEB2;
@@ -719,7 +719,7 @@ button.kv.tp .ch { position: absolute; right: 14px; top: 50%; transform: transla
 @font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('../fonts/IBMPlexMono-500.woff2') format('woff2'); }
 @font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 600; font-display: swap; src: url('../fonts/IBMPlexMono-600.woff2') format('woff2'); }
 :root { --mono: 'IBM Plex Mono', ui-monospace, Menlo, monospace; --body4: 'Figtree', -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif; }
-@media (prefers-color-scheme: dark) {
+@media not all {
   :root { --bg: #0B0C0E; --card: #15171A; --fill: rgba(255,255,255,.07); --sep: rgba(255,255,255,.07); --bar: rgba(14,15,17,.92);
     --t1: #F2F3F4; --t2: #B3B8BE; --t3: #858C94; --t4: #5E656C; --amber: #EFA046; --green: #6CC08E; }
   .stick { background: rgba(11,12,14,.97); }
@@ -852,7 +852,7 @@ html, body { font-family: var(--body4); }
 .tabbar { background: var(--bar); border-top: .5px solid var(--sep); }
 .tabbar button { font-family: var(--body4); }
 
-@media (prefers-color-scheme: light) {
+@media all {
   .prog4 .bar, .ageb, .pl3 .mb, .gantt4 .trk { background: rgba(0,0,0,.07); }
   .gantt4 .trk i.next { background: rgba(0,0,0,.12); }
   .stick { background: rgba(242,242,247,.97); }
@@ -879,7 +879,7 @@ html, body { font-family: var(--body4); }
 
 /* Ship test (Oct 2026): light mode - the header buttons sat white-on-white and the white logo vanished on the light page
    (only on the light pages: a photo header keeps the dark bar, white logo and white buttons) */
-@media (prefers-color-scheme: light) {
+@media all {
   body:not(:has(.hero:not(.big))) .top:not(.solid) .tib, body:not(:has(.hero:not(.big))) .top:not(.solid) .icon { background: var(--card); color: var(--t1); box-shadow: 0 0 0 .5px var(--sep), 0 1px 3px rgba(0,0,0,.08); }
   body:not(:has(.hero:not(.big))) .top:not(.solid) .tlogo img { content: url('../brand/a2h-logo-on-white.png'); }
   body:not(:has(.hero:not(.big))) .top:not(.solid) .tlogo .tapp, body:not(:has(.hero:not(.big))) .top:not(.solid) .brand .chev { color: var(--t1); }
@@ -893,7 +893,7 @@ html, body { font-family: var(--body4); }
 .phead .fstat { position: relative; } .phead .fstat::after { content: ''; position: absolute; inset: -12px -6px; }
 /* Light: teal text on its own tint 4.2 -> 4.6:1 (a lighter tint; the text keeps the firm teal). The light --amber
    above went #A86A12 -> #8F5A0E so "waiting" counts and revision tags pass 4.5:1 on white and on their tint. */
-@media (prefers-color-scheme: light) {
+@media all {
   .tile.r, .ntag.b, .doc .dm i, .doc[data-go] .dm i { background: color-mix(in srgb, var(--red) 8%, transparent); }
 }
 /* Oct 21: my list - Edit / Add in the header, a Remove on each project while editing, and an empty list's way in */
