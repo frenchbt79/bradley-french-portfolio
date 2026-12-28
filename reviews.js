@@ -77,6 +77,7 @@ function rvInit(root){
 }
 /* Full sets, behind a password. The PDFs are encrypted (full-sets/*.bin); made by _working/full-sets-lock-1227/lock.py */
 const FSL={s:"B8EJdbcHaJz8f43v/5J+fA==",c:"QtlqgUl85mJmE+Jp9qjJ8otIOvyplQMoENohAbvv"};
+const fsWin=window.open.bind(window); /* kept here because index.html names its image viewer open() */
 let fsKey=null;const fsUrl={},fsB=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
 async function fsOpen(pw){
   const raw=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw.trim().toLowerCase()),"PBKDF2",false,["deriveKey"]),
@@ -119,8 +120,8 @@ function fullSets(){
       const ready=()=>a.innerHTML=`<a href="${fsUrl[f]}" target="_blank" rel="noopener">Open PDF</a><a href="${fsUrl[f]}" download="${f}.pdf">Save PDF</a>`,
         ask=t=>{a.innerHTML=`<button type="button">${t}</button>`;a.firstChild.onclick=open},
         open=async()=>{
-          if(fsUrl[f])return void window.open(fsUrl[f],"_blank");if(busy)return;busy=true;
-          const w=window.open("","_blank");if(w){w.document.title="Loading";w.document.body.style.cssText="font:18px Arial,sans-serif;padding:40px;background:#f7ede5;color:#1e1e1e";w.document.body.textContent="Loading the full set"}
+          if(fsUrl[f])return void fsWin(fsUrl[f],"_blank");if(busy)return;busy=true;
+          const w=fsWin("","_blank");if(w){w.document.title="Loading";w.document.body.style.cssText="font:18px Arial,sans-serif;padding:40px;background:#f7ede5;color:#1e1e1e";w.document.body.textContent="Loading the full set"}
           a.textContent="Loading";
           try{fsUrl[f]=await fsLoad(f,n=>{a.textContent=`Loading ${n}%`;if(w&&!w.closed)w.document.body.textContent=`Loading the full set, ${n}%`});ready();if(w&&!w.closed)w.location.replace(fsUrl[f])}
           catch(e){if(w)w.close();ask("Loading stopped. Try again")}busy=false};
