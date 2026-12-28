@@ -57,7 +57,7 @@ function rvInit(root){
      <p class="rvr">Each bar is one sheet, and its height shows the number of comments. Select an orange sheet number to open it.</p>
      <div class="rvs" style="--n:${set.v.length>8?5:4}" role="group" aria-label="Sheet">${set.v.map((v,j)=>`<button type="button" data-ro="${j}"><img src="${rvIm(v.f+"-s")}" alt="" loading="lazy"><b>${v.n?`${v.s} ${v.t}`:v.t}</b>${v.n?`${v.n} comments`:"First page of the PDF"}</button>`).join("")}</div>
      <div class="rvw"></div>
-     <p class="rvf"><a href="full-sets/${set.t.replace(/ /g,"-")}-Drawing-Review.pdf" target="_blank" rel="noopener">Full review set, ${set.of} sheets</a> PDF, ${({hospital:90,medical:94,municipal:46})[set.k]} MB. Links in the set work best in Adobe Acrobat or Bluebeam.</p>
+     <p class="rvf"><button type="button" data-fs>Full review set, ${set.of} sheets</button> Password required.</p>
      <div class="rvp"><h5>Two sheets, one conflict</h5><p>Most comments come from reading one sheet against another, as these examples from this set show.</p>${set.p.map(q=>`<div class="rvq"><h6>${q.t}</h6>${["a","b"].map(s=>`<figure><div class="im"><img src="${rvIm(set.k+"-"+q.k+"-"+s)}" alt="${q[s][1]}, sheet ${q[s][0]}: ${q[s][2]}" loading="lazy">${q[s][3]?`<u style="left:${q[s][3][0]}%;top:${q[s][3][1]}%;width:${q[s][3][2]}%;height:${q[s][3][3]}%"></u>`:""}</div><figcaption><b>${q[s][0]}, ${q[s][1].replace(/^(?!HVAC)./,x=>x.toLowerCase())}.</b> ${q[s][2]}</figcaption></figure>`).join("")}</div>`).join("")}</div>`;
     const rd=z.querySelector(".rvr"),b0=rd.innerHTML;
     z.querySelectorAll("[data-rm]").forEach(b=>{b.onpointerenter=b.onfocus=b.onclick=()=>rd.innerHTML=say(set.map[+b.dataset.rm])});
@@ -74,4 +74,37 @@ function rvInit(root){
   if(!rvInit.on){rvInit.on=1;addEventListener("resize",()=>rvInit.fit&&rvInit.fit())}
   rvInit.fit=()=>{if(!st||!st.isConnected)return;size();cur>=0?go(cur,false):place()};
   load(0);
+}
+/* Full sets, behind a password. The PDFs are encrypted (full-sets/*.bin); made by _working/full-sets-lock-1227/lock.py */
+const FSL={s:"B8EJdbcHaJz8f43v/5J+fA==",c:"QtlqgUl85mJmE+Jp9qjJ8otIOvyplQMoENohAbvv"};
+let fsKey=null;const fsUrl={},fsB=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const fsHtml=()=>`<h4 id="e-full">Full sets</h4><p class="chl">All three sample sets from cover to last sheet, with every comment in place. A password is required, available on request through <a href="#contact">Contact</a>.</p><div class="fsz"></div>`;
+async function fsOpen(pw){
+  const raw=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw.trim().toLowerCase()),"PBKDF2",false,["deriveKey"]),
+    key=await crypto.subtle.deriveKey({name:"PBKDF2",hash:"SHA-256",salt:fsB(FSL.s),iterations:600000},raw,{name:"AES-GCM",length:256},false,["decrypt"]),c=fsB(FSL.c);
+  await crypto.subtle.decrypt({name:"AES-GCM",iv:c.slice(0,12)},key,c.slice(12));return key;
+}
+async function fsLoad(f,say){
+  const r=await fetch(`full-sets/${f}.bin`);if(!r.ok)throw 0;
+  const all=+r.headers.get("content-length"),rd=r.body.getReader(),parts=[];let got=0;
+  for(;;){const {done,value}=await rd.read();if(done)break;parts.push(value);got+=value.length;say(all?Math.min(99,Math.floor(got/all*100)):0)}
+  const b=new Uint8Array(await new Blob(parts).arrayBuffer());
+  return URL.createObjectURL(new Blob([await crypto.subtle.decrypt({name:"AES-GCM",iv:b.subarray(0,12)},fsKey,b.subarray(12))],{type:"application/pdf"}));
+}
+function fsInit(root){
+  const z=root.querySelector(".fsz");if(!z)return;
+  root.addEventListener("click",e=>{if(e.target.closest("[data-fs]"))root.querySelector('.tabs [data-to="e-full"]').click()});
+  const list=()=>{
+    z.innerHTML=`<div class="fsl">${RV.map(r=>{const f=r.t.replace(/ /g,"-")+"-Drawing-Review";return `<div><h5>${r.t}</h5><p>${r.of} sheets, ${r.n} comments. PDF, ${({hospital:90,medical:94,municipal:46})[r.k]} MB.</p><p class="fsa" data-f="${f}" aria-live="polite"></p></div>`}).join("")}</div><p class="cap2">Links in the sets work best in Adobe Acrobat or Bluebeam.</p>`;
+    z.querySelectorAll(".fsa").forEach(a=>{
+      const f=a.dataset.f,ready=()=>a.innerHTML=`<a href="${fsUrl[f]}" target="_blank" rel="noopener">Open PDF</a><a href="${fsUrl[f]}" download="${f}.pdf">Save PDF</a>`,
+        ask=t=>{a.innerHTML=`<button type="button">${t}</button>`;a.firstChild.onclick=async()=>{
+          a.textContent="Loading";try{fsUrl[f]=await fsLoad(f,n=>a.textContent=`Loading ${n}%`);ready()}catch(e){ask("Loading stopped. Try again")}}};
+      fsUrl[f]?ready():ask("Load full set")});
+  };
+  if(fsKey)return list();
+  z.innerHTML=`<form class="fsf"><label for="fsp">Password</label><div><input id="fsp" type="password" autocomplete="off" required><button type="submit">Open</button></div><p role="alert"></p></form>`;
+  const q=z.querySelector("form"),m=q.querySelector("[role=alert]"),b=q.querySelector("button");
+  q.onsubmit=async e=>{e.preventDefault();m.textContent="";b.disabled=true;
+    try{fsKey=await fsOpen(q.querySelector("input").value);list()}catch(x){m.textContent="That password does not match.";b.disabled=false;q.querySelector("input").select()}};
 }
