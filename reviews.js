@@ -78,7 +78,6 @@ function rvInit(root){
 /* Full sets, behind a password. The PDFs are encrypted (full-sets/*.bin); made by _working/full-sets-lock-1227/lock.py */
 const FSL={s:"B8EJdbcHaJz8f43v/5J+fA==",c:"QtlqgUl85mJmE+Jp9qjJ8otIOvyplQMoENohAbvv"};
 let fsKey=null;const fsUrl={},fsB=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
-const fsHtml=()=>`<h4 id="e-full">Full sets</h4><p class="chl">All three sample sets from cover to last sheet, with every comment in place. A password is required, available on request through <a href="#contact">Contact</a>.</p><div class="fsz"></div>`;
 async function fsOpen(pw){
   const raw=await crypto.subtle.importKey("raw",new TextEncoder().encode(pw.trim().toLowerCase()),"PBKDF2",false,["deriveKey"]),
     key=await crypto.subtle.deriveKey({name:"PBKDF2",hash:"SHA-256",salt:fsB(FSL.s),iterations:600000},raw,{name:"AES-GCM",length:256},false,["decrypt"]),c=fsB(FSL.c);
@@ -91,20 +90,42 @@ async function fsLoad(f,say){
   const b=new Uint8Array(await new Blob(parts).arrayBuffer());
   return URL.createObjectURL(new Blob([await crypto.subtle.decrypt({name:"AES-GCM",iv:b.subarray(0,12)},fsKey,b.subarray(12))],{type:"application/pdf"}));
 }
-function fsInit(root){
-  const z=root.querySelector(".fsz");if(!z)return;
-  root.addEventListener("click",e=>{if(e.target.closest("[data-fs]"))root.querySelector('.tabs [data-to="e-full"]').click()});
+const fsForm=`<form class="fsf"><label for="fsp">Password</label><div><input id="fsp" type="password" autocomplete="off" required><button type="submit">Open</button></div><p role="alert"></p></form>`;
+function fsWire(q,done){
+  const m=q.querySelector("[role=alert]"),b=q.querySelector("button"),i=q.querySelector("input");
+  q.onsubmit=async e=>{e.preventDefault();m.textContent="";b.disabled=true;
+    try{fsKey=await fsOpen(i.value);done()}catch(x){m.textContent="That password does not match.";b.disabled=false;i.select()}};
+}
+/* The tab asks for the password where it was selected, then opens the Full sets page */
+function fsAsk(at){
+  const go=()=>{location.hash="full-sets"};if(fsKey)return go();
+  const d=document.createElement("dialog"),r=at.getBoundingClientRect(),w=Math.min(400,innerWidth-32);
+  d.className="fsd";d.setAttribute("aria-labelledby","fsdt");d.innerHTML=`<button type="button" class="fsx" aria-label="Close">×</button><h5 id="fsdt">Full sets</h5>${fsForm}<p class="fsn">Need the password? <a href="#contact">Contact</a></p>`;
+  document.body.append(d);d.style.width=w+"px";
+  d.onclose=()=>d.remove();d.onclick=e=>{if(e.target===d||e.target.closest(".fsx,a"))d.close()};
+  d.showModal();const h=d.offsetHeight;
+  d.style.left=Math.max(16,Math.min(innerWidth-w-16,r.left-24))+"px";d.style.top=Math.max(16,Math.min(innerHeight-h-16,r.bottom+14))+"px";
+  fsWire(d.querySelector("form"),()=>{d.close();go()});d.querySelector("input").focus();
+}
+function fsInit(root){root.addEventListener("click",e=>{const b=e.target.closest("[data-fs]");if(b)fsAsk(b)})}
+function fullSets(){
+  nwShell(`${nwTop("full-sets","Full","sets","Three complete construction sets from cover to last sheet, with every IssueReady comment in place.").replace('href="#software">← All software','href="#issueready">← IssueReady')}<div class="fsz"></div>
+  <p class="cap2 lgl">Sets are shown with names changed and logos, seals and location maps removed. Drawings were prepared by others, and all rights remain with their owners. Comments come from software and AI readers and are for the design team to confirm. A review raises code questions, but it is not a code review, a certification or a licensed professional's review.</p>`,"fsg");
+  const z=app.querySelector(".fsz");
   const list=()=>{
-    z.innerHTML=`<div class="fsl">${RV.map(r=>{const f=r.t.replace(/ /g,"-")+"-Drawing-Review";return `<div><h5>${r.t}</h5><p>${r.of} sheets, ${r.n} comments. PDF, ${({hospital:90,medical:94,municipal:46})[r.k]} MB.</p><p class="fsa" data-f="${f}" aria-live="polite"></p></div>`}).join("")}</div><p class="cap2">Links in the sets work best in Adobe Acrobat or Bluebeam.</p>`;
-    z.querySelectorAll(".fsa").forEach(a=>{
-      const f=a.dataset.f,ready=()=>a.innerHTML=`<a href="${fsUrl[f]}" target="_blank" rel="noopener">Open PDF</a><a href="${fsUrl[f]}" download="${f}.pdf">Save PDF</a>`,
-        ask=t=>{a.innerHTML=`<button type="button">${t}</button>`;a.firstChild.onclick=async()=>{
-          a.textContent="Loading";try{fsUrl[f]=await fsLoad(f,n=>a.textContent=`Loading ${n}%`);ready()}catch(e){ask("Loading stopped. Try again")}}};
-      fsUrl[f]?ready():ask("Load full set")});
+    z.innerHTML=`<div class="fsl">${RV.map(r=>{const f=r.t.replace(/ /g,"-")+"-Drawing-Review",c=r.v.find(v=>!v.n)||r.v[0];return `<div data-f="${f}"><button type="button" class="fsi" aria-label="Open ${r.t}, full set"><img src="${rvIm(c.f)}" alt="Cover of the ${r.t} review set"></button><h5>${r.t}</h5><p>${r.of} sheets, ${r.n} comments. PDF, ${({hospital:90,medical:94,municipal:46})[r.k]} MB.</p><p class="fsa" aria-live="polite"></p></div>`}).join("")}</div><p class="cap2">Links in the sets work best in Adobe Acrobat or Bluebeam.</p>`;
+    z.querySelectorAll("[data-f]").forEach(x=>{
+      const f=x.dataset.f,a=x.querySelector(".fsa"),im=x.querySelector(".fsi");let busy=false;
+      const ready=()=>a.innerHTML=`<a href="${fsUrl[f]}" target="_blank" rel="noopener">Open PDF</a><a href="${fsUrl[f]}" download="${f}.pdf">Save PDF</a>`,
+        ask=t=>{a.innerHTML=`<button type="button">${t}</button>`;a.firstChild.onclick=open},
+        open=async()=>{
+          if(fsUrl[f])return void window.open(fsUrl[f],"_blank");if(busy)return;busy=true;
+          const w=window.open("","_blank");if(w){w.document.title="Loading";w.document.body.style.cssText="font:18px Arial,sans-serif;padding:40px;background:#f7ede5;color:#1e1e1e";w.document.body.textContent="Loading the full set"}
+          a.textContent="Loading";
+          try{fsUrl[f]=await fsLoad(f,n=>{a.textContent=`Loading ${n}%`;if(w&&!w.closed)w.document.body.textContent=`Loading the full set, ${n}%`});ready();if(w&&!w.closed)w.location.replace(fsUrl[f])}
+          catch(e){if(w)w.close();ask("Loading stopped. Try again")}busy=false};
+      im.onclick=open;fsUrl[f]?ready():ask("Open PDF")});
   };
   if(fsKey)return list();
-  z.innerHTML=`<form class="fsf"><label for="fsp">Password</label><div><input id="fsp" type="password" autocomplete="off" required><button type="submit">Open</button></div><p role="alert"></p></form>`;
-  const q=z.querySelector("form"),m=q.querySelector("[role=alert]"),b=q.querySelector("button");
-  q.onsubmit=async e=>{e.preventDefault();m.textContent="";b.disabled=true;
-    try{fsKey=await fsOpen(q.querySelector("input").value);list()}catch(x){m.textContent="That password does not match.";b.disabled=false;q.querySelector("input").select()}};
+  z.innerHTML=fsForm+`<p class="cap2">Need the password? <a href="#contact">Contact</a></p>`;fsWire(z.querySelector("form"),list);
 }
