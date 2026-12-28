@@ -1,4 +1,4 @@
-/* Envision 365: sample set reviews */
+/* IssueReady: sample set reviews */
 .rvt{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid #D9CBBF}
 .rvt button{background:none;border:0;text-align:left;padding:0 calc(var(--u)*20) calc(var(--u)*16) 0;font-size:calc(var(--u)*16);line-height:1.4;color:var(--ink)}
 .rvt b{display:block;font-family:"Antonio",var(--display);font-weight:700;text-transform:uppercase;font-size:calc(var(--u)*30);line-height:1.25}
